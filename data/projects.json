@@ -330,6 +330,122 @@
       "stats": []
     },
     {
+      "id": "136071709",
+      "title": "Customer Care Panel · Nissan",
+      "videoCase": {
+        "youtube": "mU-JLeHMAko"
+      },
+      "meta": "Product · Data",
+      "eyebrow": "Customer care panel · Nissan · 2022",
+      "summary": "A customer care panel for Nissan — product design and UI/UX for an internal digital tool.",
+      "secondary": false,
+      "visible": true,
+      "source": "behance",
+      "behanceUrl": "https://www.behance.net/gallery/136071709/Customer-Care-Panel-Nissan",
+      "tools": [
+        "Adobe XD",
+        "Adobe Photoshop"
+      ],
+      "cover": "assets/work/136071709/cover.webp",
+      "hoverImages": [
+        "assets/work/136071709/cover.webp"
+      ],
+      "firstImage": "assets/work/136071709/01.webp",
+      "blocks": [
+        {
+          "type": "image",
+          "src": "assets/work/136071709/01.webp",
+          "caption": "",
+          "alt": "",
+          "w": 600,
+          "h": 733,
+          "id": "b0buy4cpdnyit"
+        },
+        {
+          "type": "image",
+          "src": "assets/work/136071709/02.webp",
+          "caption": "",
+          "alt": "",
+          "w": 266,
+          "h": 133,
+          "id": "bjkfrvguic1ju"
+        },
+        {
+          "type": "image",
+          "src": "assets/work/136071709/03.webp",
+          "caption": "",
+          "alt": "",
+          "w": 600,
+          "h": 883,
+          "id": "b4skkdp505urj"
+        },
+        {
+          "type": "image",
+          "src": "assets/work/136071709/04.webp",
+          "caption": "",
+          "alt": "",
+          "w": 534,
+          "h": 267,
+          "id": "bfyv39y759ek4"
+        },
+        {
+          "type": "image",
+          "src": "assets/work/136071709/05.webp",
+          "caption": "",
+          "alt": "",
+          "w": 600,
+          "h": 900,
+          "id": "bjgtzjfb45yy2"
+        },
+        {
+          "type": "image",
+          "src": "assets/work/136071709/06.webp",
+          "caption": "",
+          "alt": "",
+          "w": 600,
+          "h": 693,
+          "id": "bx4fcfxiwh89m"
+        },
+        {
+          "type": "image",
+          "src": "assets/work/136071709/07.webp",
+          "caption": "",
+          "alt": "",
+          "w": 600,
+          "h": 1103,
+          "id": "bkudvvcl4ibki"
+        },
+        {
+          "type": "image",
+          "src": "assets/work/136071709/08.webp",
+          "caption": "",
+          "alt": "",
+          "w": 600,
+          "h": 1200,
+          "id": "b0ncv8m8mcksg"
+        },
+        {
+          "type": "image",
+          "src": "assets/work/136071709/09.webp",
+          "caption": "",
+          "alt": "",
+          "w": 600,
+          "h": 1200,
+          "id": "b6dltkljkbnsn"
+        },
+        {
+          "type": "image",
+          "src": "assets/work/136071709/10.webp",
+          "caption": "",
+          "alt": "",
+          "w": 600,
+          "h": 1030,
+          "id": "bwnuihw0w8snk"
+        }
+      ],
+      "subprojects": []
+    },
+    {
       "id": "remessa",
       "title": "Remessa Online",
       "meta": "Product Design Lead · Fintech growth",
@@ -590,122 +706,6 @@
         }
       ],
       "stats": []
-    },
-    {
-      "id": "136071709",
-      "title": "Customer Care Panel · Nissan",
-      "videoCase": {
-        "youtube": "mU-JLeHMAko"
-      },
-      "meta": "Product · Data",
-      "eyebrow": "Customer care panel · Nissan · 2022",
-      "summary": "A customer care panel for Nissan — product design and UI/UX for an internal digital tool.",
-      "secondary": false,
-      "visible": true,
-      "source": "behance",
-      "behanceUrl": "https://www.behance.net/gallery/136071709/Customer-Care-Panel-Nissan",
-      "tools": [
-        "Adobe XD",
-        "Adobe Photoshop"
-      ],
-      "cover": "assets/work/136071709/cover.webp",
-      "hoverImages": [
-        "assets/work/136071709/cover.webp"
-      ],
-      "firstImage": "assets/work/136071709/01.webp",
-      "blocks": [
-        {
-          "type": "image",
-          "src": "assets/work/136071709/01.webp",
-          "caption": "",
-          "alt": "",
-          "w": 600,
-          "h": 733,
-          "id": "b0buy4cpdnyit"
-        },
-        {
-          "type": "image",
-          "src": "assets/work/136071709/02.webp",
-          "caption": "",
-          "alt": "",
-          "w": 266,
-          "h": 133,
-          "id": "bjkfrvguic1ju"
-        },
-        {
-          "type": "image",
-          "src": "assets/work/136071709/03.webp",
-          "caption": "",
-          "alt": "",
-          "w": 600,
-          "h": 883,
-          "id": "b4skkdp505urj"
-        },
-        {
-          "type": "image",
-          "src": "assets/work/136071709/04.webp",
-          "caption": "",
-          "alt": "",
-          "w": 534,
-          "h": 267,
-          "id": "bfyv39y759ek4"
-        },
-        {
-          "type": "image",
-          "src": "assets/work/136071709/05.webp",
-          "caption": "",
-          "alt": "",
-          "w": 600,
-          "h": 900,
-          "id": "bjgtzjfb45yy2"
-        },
-        {
-          "type": "image",
-          "src": "assets/work/136071709/06.webp",
-          "caption": "",
-          "alt": "",
-          "w": 600,
-          "h": 693,
-          "id": "bx4fcfxiwh89m"
-        },
-        {
-          "type": "image",
-          "src": "assets/work/136071709/07.webp",
-          "caption": "",
-          "alt": "",
-          "w": 600,
-          "h": 1103,
-          "id": "bkudvvcl4ibki"
-        },
-        {
-          "type": "image",
-          "src": "assets/work/136071709/08.webp",
-          "caption": "",
-          "alt": "",
-          "w": 600,
-          "h": 1200,
-          "id": "b0ncv8m8mcksg"
-        },
-        {
-          "type": "image",
-          "src": "assets/work/136071709/09.webp",
-          "caption": "",
-          "alt": "",
-          "w": 600,
-          "h": 1200,
-          "id": "b6dltkljkbnsn"
-        },
-        {
-          "type": "image",
-          "src": "assets/work/136071709/10.webp",
-          "caption": "",
-          "alt": "",
-          "w": 600,
-          "h": 1030,
-          "id": "bwnuihw0w8snk"
-        }
-      ],
-      "subprojects": []
     },
     {
       "id": "135764741",

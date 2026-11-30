@@ -243,8 +243,9 @@ function wire(reel) {
 /* the video case in the first frame. Same rule as the film on projeto.html:
    the YouTube still stays up until the player says it is really playing, so
    there is never a black frame; it plays muted while in view and pauses when
-   it leaves. The player takes no pointer, so the row can still be dragged
-   across it; the small button turns the sound on. */
+   it leaves, with YouTube's automatic captions kept off (js/yt.js). The player
+   takes no pointer, so the row can still be dragged across it; the small
+   button turns the sound on. */
 function wireFilm(fig) {
   const id = fig.dataset.yt;
   const still = fig.querySelector('.film-still');
@@ -252,24 +253,11 @@ function wireFilm(fig) {
   still.addEventListener('load', () => {
     if (still.naturalWidth <= 120 && !still.dataset.fb) { still.dataset.fb = '1'; still.src = `https://i.ytimg.com/vi/${id}/hqdefault.jpg`; }
   });
-  let iframe = null, heard = false, shown = false, inView = false, muted = true;
-  const post = (msg) => iframe && iframe.contentWindow && iframe.contentWindow.postMessage(JSON.stringify(msg), '*');
-  const send = (func, args = []) => post({ event: 'command', func, args });
+  let iframe = null, player = null, shown = false, inView = false, muted = true;
   const show = () => { if (!shown) { shown = true; fig.classList.add('playing'); } };
-  addEventListener('message', e => {
-    if (!iframe || e.source !== iframe.contentWindow) return;
-    let d; try { d = typeof e.data === 'string' ? JSON.parse(e.data) : e.data; } catch (_) { return; }
-    if (!d || !d.event) return;
-    heard = true;
-    if (d.event === 'onReady') {
-      send('addEventListener', ['onStateChange']);
-      if (!inView) send('pauseVideo');
-    }
-    /* the films have no speech: YouTube's automatic captions only invent words */
-    if (d.event === 'apiInfoDelivery' && d.info && (d.info.namespaces || []).includes('captions')) send('unloadModule', ['captions']);
-    const st = d.event === 'onStateChange' ? d.info : (d.event === 'infoDelivery' && d.info) ? d.info.playerState : undefined;
-    if (st === 1) show();
-  });
+  /* commands go through YouTube's own API (js/yt.js), which also keeps the
+     automatic captions off: the films have no speech, they only print "[music]" */
+  const call = (fn) => { if (player && typeof player[fn] === 'function') player[fn](); };
   const load = () => {
     const q = new URLSearchParams({
       autoplay: '1', mute: '1', playsinline: '1', loop: '1', playlist: id, controls: '0', rel: '0',
@@ -282,26 +270,28 @@ function wireFilm(fig) {
     iframe.tabIndex = -1;
     iframe.allow = 'autoplay; encrypted-media; picture-in-picture';
     fig.insertBefore(iframe, btn);
-    iframe.addEventListener('load', () => {
-      let n = 0;
-      const hello = () => { if (heard || ++n > 40) return; post({ event: 'listening', id: 1, channel: 'widget' }); setTimeout(hello, 250); };
-      hello();
-      setTimeout(show, 12000);   /* the still never holds longer than this */
-    });
+    iframe.addEventListener('load', () => setTimeout(show, 12000), { once: true });   /* the still never holds longer than this */
+    if (window.__ytAttach) {
+      window.__ytAttach(iframe, { onPlaying: show }).then(p => {
+        player = p;
+        if (!muted) p.unMute();
+        if (inView) p.playVideo(); else p.pauseVideo();
+      });
+    }
   };
   if ('IntersectionObserver' in window) {
     new IntersectionObserver(entries => entries.forEach(en => {
       inView = en.isIntersecting;
-      if (inView) { if (!iframe) load(); else send('playVideo'); }
-      else if (iframe) send('pauseVideo');
+      if (inView) { if (!iframe) load(); else call('playVideo'); }
+      else if (iframe) call('pauseVideo');
     }), { threshold: 0.35 }).observe(fig);
   } else load();
   btn.addEventListener('click', e => {
     e.preventDefault();
     if (!iframe) load();
     muted = !muted;
-    send(muted ? 'mute' : 'unMute');
-    if (!muted) send('playVideo');
+    call(muted ? 'mute' : 'unMute');
+    if (!muted) call('playVideo');
     btn.textContent = muted ? L.soundOn : L.soundOff;
     btn.setAttribute('aria-pressed', String(!muted));
   });

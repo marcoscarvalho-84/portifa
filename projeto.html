@@ -278,6 +278,7 @@ img{max-width:100%;display:block}
 <main id="app"></main>
 
 <script src="js/lang.js?v=311"></script>
+<script src="js/yt.js?v=1"></script>
 <script>
 'use strict';
 
@@ -487,6 +488,9 @@ function setupFilm(root){
     });
     frame.appendChild(iframe);
     frame.classList.add('live');
+    /* YouTube's own API keeps the automatic captions off ("[music]") and
+       reports play reliably; the handshake above stays as a fallback */
+    if (window.__ytAttach) window.__ytAttach(iframe, { onPlaying: () => { started = true; show(); } });
   };
   frame.querySelector('.film-play').addEventListener('click', () => load(true));
   let pausedByScroll = false;

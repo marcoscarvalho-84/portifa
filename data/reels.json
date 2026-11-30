@@ -15,8 +15,10 @@
     "r": 0.933
    },
    {
-    "src": "assets/cms/8366f720b2384ea7.webp",
-    "r": 1.777
+    "src": "assets/work/solvefy/ds-loop.webp",
+    "r": 1.778,
+    "video": "assets/work/solvefy/ds-loop.mp4",
+    "poster": "assets/work/solvefy/ds-loop.webp"
    },
    {
     "src": "decks/solvefy/img/timeline.webp",
