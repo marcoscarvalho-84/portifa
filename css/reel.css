@@ -1,0 +1,183 @@
+/* ============================================================
+   CASE REELS — see js/reel.js
+   One fixed frame size for every picture, so a row reads as a sequence and
+   never as a collage. Square corners and hairlines, like the rest of the site.
+   ============================================================ */
+.reels{
+  /* the frame: wide enough that the next one peeks in from the right */
+  --rc-w:min(1080px, 66vw);
+  /* 16:9 is the shape of nearly every picture here (slides, Behance boards),
+     so a cover fills the frame without losing the words at its edges */
+  --rc-ratio:16 / 9;
+  --rc-gap:clamp(14px, 1.6vw, 28px);
+  /* the row starts on the same line as the text above it (.pad + .max) */
+  --rc-inset:max(32px, calc((100% - 1600px) / 2));
+  --tone:color-mix(in srgb, var(--fg) 6%, var(--bg));
+  --ease:cubic-bezier(.16,.84,.36,1);
+}
+.reel{padding:clamp(56px, 9vh, 120px) 0 0;border-top:1px solid var(--line-th)}
+.reel:first-child{border-top:0;padding-top:clamp(20px, 4vh, 48px)}
+.reel:last-child{padding-bottom:clamp(48px, 8vh, 110px)}
+
+/* ---- head: number · title · one line about it ---- */
+.reel-grid{
+  display:grid;grid-template-columns:minmax(42px, 1fr) 6fr 5fr;column-gap:clamp(16px, 2vw, 36px);
+  align-items:start;margin-bottom:clamp(26px, 4vh, 48px);
+}
+.reel-no{
+  font-size:12px;letter-spacing:.2em;color:var(--gray-th);padding-top:.9em;
+  font-variant-numeric:tabular-nums;
+}
+.reel-title{font-weight:700;font-size:clamp(30px, 4.2vw, 68px);line-height:.98;letter-spacing:-.025em}
+.reel-title a{display:inline-block;transition:opacity .3s ease}
+.reel-title a:hover{opacity:.62}
+.reel-copy{padding-top:.4em}
+.reel-sum{
+  font-weight:200;font-size:clamp(15.5px, 1.3vw, 20px);line-height:1.42;max-width:44ch;
+  color:color-mix(in srgb, var(--fg) 80%, var(--bg));
+  display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden;
+}
+.reel-meta{
+  margin-top:16px;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--gray-th);
+  max-width:52ch;line-height:1.6;
+}
+
+/* ---- the row ---- */
+.reel-track{
+  display:flex;gap:var(--rc-gap);
+  overflow-x:auto;overflow-y:hidden;overscroll-behavior-x:contain;
+  scroll-snap-type:x mandatory;
+  padding-inline:var(--rc-inset);scroll-padding-inline:var(--rc-inset);
+  scrollbar-width:none;outline:none;
+}
+.reel-track::-webkit-scrollbar{display:none}
+.reel-track:focus-visible{box-shadow:inset 0 0 0 1px var(--fg)}
+.reel-track.dragging,.reel-track.settling{scroll-snap-type:none}
+.reel-track.dragging{user-select:none}
+.reel-track.dragging .rc{pointer-events:none}
+
+.rc{
+  position:relative;flex:0 0 var(--rc-w);aspect-ratio:var(--rc-ratio);
+  overflow:hidden;background:var(--tone);scroll-snap-align:start;margin:0;
+}
+.rc img,.rc video{display:block;-webkit-user-drag:none;user-select:none}
+
+/* cover: fills the frame. A frame away from the start of the row sits a touch
+   closer (--zs, set in reel.js) and settles to its true size as it arrives,
+   so the one you are looking at is never cropped */
+.rc-in{position:absolute;inset:0;overflow:hidden}
+.rc-cover .rc-in img,.rc-cover .rc-in video{
+  position:absolute;inset:0;width:100%;height:100%;object-fit:cover;
+  transform:scale(var(--zs, 1));transform-origin:50% 50%;will-change:transform;
+}
+
+/* frame: the whole picture on a tone, with air around it */
+.rc-frame .rc-in{display:grid;place-items:center;padding:clamp(16px, 4.2%, 52px)}
+.rc-frame .rc-in img,.rc-frame .rc-in video{
+  max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain;
+  box-shadow:0 1px 0 color-mix(in srgb, var(--fg) 8%, transparent);
+  transition:transform .9s var(--ease);
+}
+.rc-frame:hover .rc-in img,.rc-frame:hover .rc-in video{transform:scale(1.02)}
+
+/* window: a long page seen through a portrait window that scrolls itself */
+.rc-window{display:grid;place-items:center}
+.rc-win{
+  position:relative;height:86%;aspect-ratio:10 / 14;overflow:hidden;container-type:size;
+  background:var(--bg);box-shadow:0 0 0 1px var(--line-th);
+}
+.rc-win img,.rc-win video{
+  width:100%;height:auto;transform:translate3d(0, 0, 0);
+  transition:transform var(--pan, 8s) cubic-bezier(.45,0,.55,1);
+}
+.rc-window.is-panning .rc-win img,.rc-window.is-panning .rc-win video,
+.rc-window:hover .rc-win img,.rc-window:hover .rc-win video{transform:translate3d(0, calc(-100% + 100cqh), 0)}
+
+/* first frame, when the case has one: its video case (YouTube). The still
+   holds until the player is really playing; the player takes no pointer so
+   the row drags across it */
+.rc-film{background:#000}
+.rc-film .film-still,.rc-film iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.rc-film .film-still{object-fit:cover}
+.rc-film iframe{opacity:0;pointer-events:none;transition:opacity .6s ease}
+.rc-film.playing iframe{opacity:1}
+.film-k,.film-sound{
+  position:absolute;bottom:clamp(12px, 1.6vw, 22px);z-index:2;
+  font:inherit;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#f5f4f0;
+}
+.film-k{left:clamp(12px, 1.6vw, 22px);opacity:.8;pointer-events:none}
+.film-sound{
+  right:clamp(12px, 1.6vw, 22px);background:rgba(5,5,5,.5);border:1px solid rgba(245,244,240,.35);
+  border-radius:100px;padding:8px 14px;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);
+  transition:background-color .3s ease, color .3s ease;
+}
+.film-sound:hover,.film-sound[aria-pressed="true"]{background:#f5f4f0;color:#050505}
+
+/* last: the way into the full case — just the words and the arrow under
+   them, on the page itself, no frame */
+.rc.rc-cta{
+  flex:0 0 auto;aspect-ratio:auto;width:clamp(170px, 17vw, 280px);
+  background:none;color:var(--fg);overflow:visible;
+  display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:clamp(10px, 1.2vw, 18px);
+  padding-left:clamp(6px, 1vw, 16px);
+}
+.cta-t{font-weight:700;font-size:clamp(20px, 2vw, 32px);line-height:1.05;letter-spacing:-.02em;max-width:8ch}
+.cta-ar{display:block;font-size:clamp(28px, 2.8vw, 46px);line-height:1;font-weight:400;transition:transform .5s var(--ease)}
+.rc-cta:hover .cta-ar{transform:translate(.14em, -.14em)}
+.rc-cta:hover .cta-t{opacity:.7}
+
+/* ---- foot: where you are in the row ---- */
+.reel-foot-in{
+  display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:clamp(14px, 2vw, 28px);
+  margin-top:clamp(16px, 2.4vh, 26px);
+}
+.reel-count{font-size:12px;letter-spacing:.16em;color:var(--gray-th);font-variant-numeric:tabular-nums}
+.reel-count b{font-weight:500;color:var(--fg)}
+.reel-bar{position:relative;height:1px;background:var(--line-th);overflow:hidden}
+.reel-bar i{position:absolute;inset:0;background:var(--fg);transform-origin:left;transform:scaleX(.08);transition:transform .25s linear}
+.reel-nav{display:flex;gap:8px}
+.reel-btn{
+  width:44px;height:44px;border-radius:50%;border:1px solid var(--line-th);background:none;color:var(--fg);
+  font:inherit;font-size:16px;line-height:1;display:grid;place-items:center;
+  transition:border-color .3s ease, background-color .3s ease, color .3s ease, opacity .3s ease;
+}
+.reel-btn:hover:not(:disabled){background:var(--fg);color:var(--bg);border-color:var(--fg)}
+.reel-btn:disabled{opacity:.28}
+
+/* ---- entry: the frames come in from the right, one after another ---- */
+.reel .rc{opacity:0;transform:translate3d(16vw, 0, 0)}
+.reel.is-in .rc{
+  opacity:1;transform:none;
+  transition:transform 1.15s var(--ease) calc(var(--i, 0) * 85ms), opacity .8s ease calc(var(--i, 0) * 85ms),
+             background-color .5s ease;
+}
+
+/* ---- the drawn cursor over a row ---- */
+#cursor .cur-lbl{
+  position:absolute;left:0;top:0;transform:translate(-50%, -50%);
+  font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:var(--wht);white-space:nowrap;
+  opacity:0;transition:opacity .2s ease;
+}
+#cursor.drag .ring{width:92px;height:92px}
+#cursor.drag .dot{opacity:0}
+#cursor.drag .cur-lbl{opacity:1}
+.reel-track{cursor:none}
+
+/* ---- phones ---- */
+@media (max-width:760px){
+  .reels{--rc-w:84vw;--rc-inset:18px}
+  .reel-grid{grid-template-columns:1fr;row-gap:12px}
+  .reel-no{padding-top:0}
+  .reel-sum{-webkit-line-clamp:3;font-size:15px}
+  .rc.rc-cta{width:42vw}
+  .rc-frame .rc-in{padding:12px}
+}
+@media (hover:none){
+  .reel-nav{display:none}
+  .reel-foot-in{grid-template-columns:auto 1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  .reel .rc{opacity:1;transform:none}
+  .rc-cover .rc-in img,.rc-cover .rc-in video{transform:none}
+  .rc-win img,.rc-win video{transition:none}
+}

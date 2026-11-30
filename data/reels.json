@@ -1,0 +1,315 @@
+{
+ "_note": "Up to five pictures per case for the horizontal reels on product.html and craft.html (js/reel.js). r = width/height. A case missing here falls back to its first pictures.",
+ "cases": {
+  "solvefy": [
+   {
+    "src": "assets/cms/2dc4bffa9a990688.webp",
+    "r": 1.777
+   },
+   {
+    "src": "decks/solvefy/img/live-03.webp",
+    "r": 1.403
+   },
+   {
+    "src": "decks/solvefy/img/product-hub.webp",
+    "r": 0.933
+   },
+   {
+    "src": "assets/cms/8366f720b2384ea7.webp",
+    "r": 1.777
+   },
+   {
+    "src": "decks/solvefy/img/timeline.webp",
+    "r": 2.326
+   }
+  ],
+  "remessa": [
+   {
+    "src": "assets/cms/473e21aab45624fe.webp",
+    "r": 1.549
+   }
+  ],
+  "leads2b": [
+   {
+    "src": "assets/deck/leads2b/01.webp",
+    "r": 1.778
+   },
+   {
+    "src": "assets/deck/leads2b/02.webp",
+    "r": 1.778
+   },
+   {
+    "src": "assets/deck/leads2b/06.webp",
+    "r": 1.778
+   },
+   {
+    "src": "assets/deck/leads2b/07.webp",
+    "r": 1.778
+   },
+   {
+    "src": "assets/deck/leads2b/10.webp",
+    "r": 1.778
+   }
+  ],
+  "136071709": [
+   {
+    "src": "assets/deck/nissan/01.webp",
+    "r": 1.778
+   },
+   {
+    "src": "assets/deck/nissan/02.webp",
+    "r": 1.778
+   },
+   {
+    "src": "assets/deck/nissan/06.webp",
+    "r": 1.778
+   },
+   {
+    "src": "assets/deck/nissan/10.webp",
+    "r": 1.778
+   },
+   {
+    "src": "assets/deck/nissan/14.webp",
+    "r": 1.778
+   }
+  ],
+  "135764741": [
+   {
+    "src": "assets/work/135764741/01.webp",
+    "r": 1.374
+   },
+   {
+    "src": "assets/work/135764741/02.webp",
+    "r": 1.175
+   },
+   {
+    "src": "assets/work/135764741/08.webp",
+    "r": 1.023
+   },
+   {
+    "src": "assets/work/135764741/05.webp",
+    "r": 0.587
+   },
+   {
+    "src": "assets/work/135764741/11.webp",
+    "r": 0.83
+   }
+  ],
+  "118534117": [
+   {
+    "src": "assets/deck/evil-apples/01.webp",
+    "r": 1.778
+   },
+   {
+    "src": "assets/deck/evil-apples/02.webp",
+    "r": 1.778
+   },
+   {
+    "src": "assets/deck/evil-apples/08.webp",
+    "r": 1.778
+   },
+   {
+    "src": "assets/deck/evil-apples/09.webp",
+    "r": 1.778
+   },
+   {
+    "src": "assets/deck/evil-apples/18.webp",
+    "r": 1.778
+   }
+  ],
+  "76147897": [
+   {
+    "src": "assets/work/76147897/01.webp",
+    "r": 0.302
+   },
+   {
+    "src": "assets/work/76147897/02.webp",
+    "r": 4.041,
+    "video": "assets/work/76147897/02.mp4",
+    "poster": "assets/work/76147897/02-poster.webp"
+   },
+   {
+    "src": "assets/work/76147897/03.webp",
+    "r": 0.142
+   }
+  ],
+  "209221077": [
+   {
+    "src": "assets/work/209221077/01.webp",
+    "r": 1.777
+   },
+   {
+    "src": "assets/work/209221077/02.webp",
+    "r": 1.777
+   },
+   {
+    "src": "assets/work/209221077/03.webp",
+    "r": 1.825,
+    "video": "assets/work/209221077/03.mp4",
+    "poster": "assets/work/209221077/03-poster.webp"
+   },
+   {
+    "src": "assets/work/209221077/04.webp",
+    "r": 0.667
+   },
+   {
+    "src": "assets/work/209221077/05.webp",
+    "r": 0.667
+   }
+  ],
+  "250632349": [
+   {
+    "src": "assets/work/250632349/01.webp",
+    "r": 1.777
+   },
+   {
+    "src": "assets/work/250632349/02.webp",
+    "r": 1.777
+   },
+   {
+    "src": "assets/work/250632349/03.webp",
+    "r": 1.777
+   },
+   {
+    "src": "assets/work/250632349/04.webp",
+    "r": 1.777
+   },
+   {
+    "src": "assets/work/250632349/05.webp",
+    "r": 0.8
+   }
+  ],
+  "225576979": [
+   {
+    "src": "assets/work/225576979/01.webp",
+    "r": 1.777
+   },
+   {
+    "src": "assets/work/225576979/02.webp",
+    "r": 1.197
+   },
+   {
+    "src": "assets/work/225576979/03.webp",
+    "r": 1.777
+   },
+   {
+    "src": "assets/work/225576979/04.webp",
+    "r": 1.777
+   },
+   {
+    "src": "assets/work/225576979/05.webp",
+    "r": 1.777
+   }
+  ],
+  "54196333": [
+   {
+    "src": "assets/work/54196333/01.webp",
+    "r": 1.772
+   },
+   {
+    "src": "assets/work/54196333/02.webp",
+    "r": 1.026
+   },
+   {
+    "src": "assets/work/54196333/03.webp",
+    "r": 1.772
+   },
+   {
+    "src": "assets/work/54196333/04.webp",
+    "r": 1.777
+   },
+   {
+    "src": "assets/work/54196333/05.webp",
+    "r": 1.772
+   }
+  ],
+  "233337759": [
+   {
+    "src": "assets/work/233337759/01.webp",
+    "r": 1.777
+   },
+   {
+    "src": "assets/work/233337759/02.webp",
+    "r": 1.777
+   },
+   {
+    "src": "assets/work/233337759/03.webp",
+    "r": 1.777
+   },
+   {
+    "src": "assets/work/233337759/04.webp",
+    "r": 1.777
+   },
+   {
+    "src": "assets/work/233337759/05.webp",
+    "r": 1.777
+   }
+  ],
+  "135014753": [
+   {
+    "src": "assets/work/135014753/01.webp",
+    "r": 2.251
+   },
+   {
+    "src": "assets/work/135014753/03.webp",
+    "r": 1.295
+   },
+   {
+    "src": "assets/work/135014753/04.webp",
+    "r": 1.125
+   },
+   {
+    "src": "assets/work/135014753/05.webp",
+    "r": 1.488
+   },
+   {
+    "src": "assets/work/135014753/06.webp",
+    "r": 0.563
+   }
+  ],
+  "120517563": [
+   {
+    "src": "assets/work/120517563/01.webp",
+    "r": 1.406
+   },
+   {
+    "src": "assets/work/120517563/05.webp",
+    "r": 0.562
+   },
+   {
+    "src": "assets/work/120517563/06.webp",
+    "r": 0.75
+   },
+   {
+    "src": "assets/work/120517563/09.webp",
+    "r": 1.778
+   },
+   {
+    "src": "assets/work/120517563/10.webp",
+    "r": 0.737
+   }
+  ],
+  "135486111": [
+   {
+    "src": "assets/work/135486111/01.webp",
+    "r": 0.55
+   },
+   {
+    "src": "assets/work/135486111/02.webp",
+    "r": 0.753
+   },
+   {
+    "src": "assets/work/135486111/03.webp",
+    "r": 1.636
+   },
+   {
+    "src": "assets/work/135486111/05.webp",
+    "r": 1.125
+   },
+   {
+    "src": "assets/work/135486111/06.webp",
+    "r": 0.9
+   }
+  ]
+ }
+}

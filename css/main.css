@@ -1683,4 +1683,6 @@ html.lang-pt:not(.lang-done) body{visibility:hidden;animation:langShow 0s 1.2s f
 /* home doors: transparent around them too, so the marks keep travelling
    through the band; each door carries its own ground */
 .v3 .doors:not(.solid){background:transparent}
-.v3 .doors:not(.solid) .door2{background:var(--bg)}
+/* 30/11/2026: no ground of their own either ("tire o bg branco") — the 3D
+   marks pass behind the three doors too */
+.v3 .doors:not(.solid) .door2{background:transparent}
