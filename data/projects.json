@@ -459,7 +459,7 @@
       "tools": [],
       "cover": null,
       "hoverImages": [
-        "assets/work/lerdo-plataforma/tela-estoque.webp"
+        "assets/work/lerdo-plataforma/jersey.webp"
       ],
       "firstImage": null,
       "blocks": [],
@@ -521,15 +521,27 @@
               "id": "b1d45aff285c5"
             },
             {
+              "id": "b2ed985eddc35",
+              "type": "image",
+              "src": "assets/work/lerdo-plataforma/jersey.webp",
+              "caption": "",
+              "alt": "One jersey, step by step: sold in four places, one stock behind every channel, color for the state, the site reading the same stock, and the order moving to shipping by itself",
+              "w": 1600,
+              "h": 900,
+              "video": "assets/work/lerdo-plataforma/jersey.mp4",
+              "poster": "assets/work/lerdo-plataforma/jersey.webp",
+              "ratio": "1600/900"
+            },
+            {
               "id": "b942a22f868db",
               "type": "image",
-              "src": "assets/work/lerdo-plataforma/painel.webp",
+              "src": "assets/work/lerdo-plataforma/painel-verde.webp",
               "caption": "",
               "alt": "Panel screens: stock, shipping, support, research, simulator and social",
               "w": 1600,
               "h": 900,
-              "video": "assets/work/lerdo-plataforma/painel.mp4",
-              "poster": "assets/work/lerdo-plataforma/painel.webp",
+              "video": "assets/work/lerdo-plataforma/painel-verde.mp4",
+              "poster": "assets/work/lerdo-plataforma/painel-verde.webp",
               "ratio": "1600/900"
             },
             {

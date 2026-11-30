@@ -315,16 +315,16 @@
   ],
   "lerdo-plataforma": [
    {
-    "src": "assets/work/lerdo-plataforma/painel.webp",
+    "src": "assets/work/lerdo-plataforma/jersey.webp",
     "r": 1.778,
-    "video": "assets/work/lerdo-plataforma/painel.mp4",
-    "poster": "assets/work/lerdo-plataforma/painel.webp"
+    "video": "assets/work/lerdo-plataforma/jersey.mp4",
+    "poster": "assets/work/lerdo-plataforma/jersey.webp"
    },
    {
-    "src": "assets/work/lerdo-plataforma/um-lugar-so.webp",
+    "src": "assets/work/lerdo-plataforma/painel-verde.webp",
     "r": 1.778,
-    "video": "assets/work/lerdo-plataforma/um-lugar-so.mp4",
-    "poster": "assets/work/lerdo-plataforma/um-lugar-so.webp"
+    "video": "assets/work/lerdo-plataforma/painel-verde.mp4",
+    "poster": "assets/work/lerdo-plataforma/painel-verde.webp"
    },
    {
     "src": "assets/work/lerdo-plataforma/expedicao.webp",
