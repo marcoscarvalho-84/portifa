@@ -312,6 +312,36 @@
     "src": "assets/work/135486111/06.webp",
     "r": 0.9
    }
+  ],
+  "lerdo-plataforma": [
+   {
+    "src": "assets/work/lerdo-plataforma/painel.webp",
+    "r": 1.778,
+    "video": "assets/work/lerdo-plataforma/painel.mp4",
+    "poster": "assets/work/lerdo-plataforma/painel.webp"
+   },
+   {
+    "src": "assets/work/lerdo-plataforma/um-lugar-so.webp",
+    "r": 1.778,
+    "video": "assets/work/lerdo-plataforma/um-lugar-so.mp4",
+    "poster": "assets/work/lerdo-plataforma/um-lugar-so.webp"
+   },
+   {
+    "src": "assets/work/lerdo-plataforma/expedicao.webp",
+    "r": 1.778,
+    "video": "assets/work/lerdo-plataforma/expedicao.mp4",
+    "poster": "assets/work/lerdo-plataforma/expedicao.webp"
+   },
+   {
+    "src": "assets/work/lerdo-plataforma/numeros.webp",
+    "r": 1.778
+   },
+   {
+    "src": "assets/work/lerdo-plataforma/claude.webp",
+    "r": 1.778,
+    "video": "assets/work/lerdo-plataforma/claude.mp4",
+    "poster": "assets/work/lerdo-plataforma/claude.webp"
+   }
   ]
  }
 }

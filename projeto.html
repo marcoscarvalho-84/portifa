@@ -161,8 +161,9 @@ img{max-width:100%;display:block}
    it and is always visible — no clipping, no scroll to reveal it */
 .gslide{flex:0 0 auto;margin:0;scroll-snap-align:start;cursor:zoom-in}
 .gslide img{height:480px;width:auto;max-width:none;display:block;pointer-events:none;background:#ecece9;border-radius:2px}
+.gslide video.loop{height:480px;width:auto;max-width:none;display:block;pointer-events:none;background:#ecece9;border-radius:2px}
 .gslide figcaption{font-size:12px;color:var(--muted);margin-top:12px;letter-spacing:.02em}
-@media (max-width:600px){.gslide img{height:58vw}}
+@media (max-width:600px){.gslide img,.gslide video.loop{height:58vw}}
 /* plain arrows, no circle — vertically centred on the image (480/2) */
 .gnav{position:absolute;top:240px;transform:translateY(-50%);background:none;border:0;padding:6px 10px;
   color:var(--fg);font-size:52px;line-height:0;cursor:pointer;z-index:2;opacity:.5;
@@ -761,7 +762,11 @@ function render(p){
         imgBlocks.forEach(b => {
           const fig = document.createElement('figure');
           fig.className = 'gslide';
-          fig.innerHTML = `<img src="${b.src}" alt="${esc(b.alt || b.caption || '')}" loading="lazy" decoding="async">` +
+          /* a piece with a loop beside it plays in the gallery too (see hasLoop);
+             the lightbox opens its still */
+          fig.dataset.full = b.src;
+          fig.innerHTML = (hasLoop(b) ? loopHTML(b)
+                            : `<img src="${b.src}" alt="${esc(b.alt || b.caption || '')}" loading="lazy" decoding="async">`) +
                           (b.caption ? `<figcaption>${esc(b.caption)}</figcaption>` : '');
           track.appendChild(fig);
         });
@@ -932,10 +937,13 @@ function initGalleries(){
       if (moved) return;
       const slide = e.target.closest('.gslide'); if (!slide) return;
       const slides = [...track.querySelectorAll('.gslide')];
-      const list = slides.map(s => ({
-        src: s.querySelector('img').src,
-        cap: s.querySelector('figcaption')?.textContent || s.querySelector('img').alt || '',
-      }));
+      const list = slides.map(s => {
+        const im = s.querySelector('img'), v = s.querySelector('video');
+        return {
+          src: im ? im.src : new URL(s.dataset.full, location.href).href,
+          cap: s.querySelector('figcaption')?.textContent || (im ? im.alt : v?.getAttribute('aria-label')) || '',
+        };
+      });
       lbOpen(list, slides.indexOf(slide));
     });
   });

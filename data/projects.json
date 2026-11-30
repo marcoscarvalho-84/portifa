@@ -446,6 +446,299 @@
       "subprojects": []
     },
     {
+      "id": "lerdo-plataforma",
+      "title": "LERDO · Commerce platform",
+      "meta": "E-commerce · Platform · AI-first · Own API · Product design",
+      "eyebrow": "Founder · Product design and build with AI · 2026",
+      "summary": "An e-commerce and operations platform I designed and built with AI for LERDO, my apparel brand. One login instead of 26 tools, its own API, Claude plugged in, and live at lerdo.cc. Built from day one to be sold to other companies.",
+      "secondary": false,
+      "visible": true,
+      "source": "internal",
+      "featured": false,
+      "behanceUrl": "",
+      "tools": [],
+      "cover": null,
+      "hoverImages": [
+        "assets/work/lerdo-plataforma/tela-estoque.webp"
+      ],
+      "firstImage": null,
+      "blocks": [],
+      "stats": [],
+      "subprojects": [
+        {
+          "id": "lerdo-1",
+          "title": "The problem",
+          "meta": "",
+          "hoverImages": [],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "Data, automation and integration are where small e-commerce breaks. Every sale copied into a spreadsheet, stock lowered by hand on each channel, someone answering \"how much is shipping?\" all day. Each task lives in a different tool, and nobody sees the whole picture.",
+              "id": "b72e5c8522cc1"
+            },
+            {
+              "id": "bb8b06644911a",
+              "type": "image",
+              "src": "assets/work/lerdo-plataforma/dia-a-dia.webp",
+              "caption": "",
+              "alt": "The day to day of a small brand, before and after the platform",
+              "w": 1600,
+              "h": 900,
+              "video": "assets/work/lerdo-plataforma/dia-a-dia.mp4",
+              "poster": "assets/work/lerdo-plataforma/dia-a-dia.webp",
+              "ratio": "1600/900"
+            },
+            {
+              "type": "text",
+              "text": "Research before code. I benchmarked 8 ready-made platforms (Shopify, Nuvemshop, Wix, WooCommerce and four more) against what LERDO needed, and priced having it built: R$300k to R$900k at market rates. None of them kept stock, orders, support and content in one place, so I designed one that does.",
+              "id": "b23f7995677a6"
+            }
+          ],
+          "stats": [
+            {
+              "value": "26 → 1",
+              "label": "tools become one login"
+            },
+            {
+              "value": "8",
+              "label": "platforms benchmarked first"
+            },
+            {
+              "value": "R$300–900k",
+              "label": "to have it built at market rates"
+            }
+          ]
+        },
+        {
+          "id": "lerdo-2",
+          "title": "One platform",
+          "meta": "",
+          "hoverImages": [],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "33 fronts in 6 groups behind one login: stock, orders, shipping, support, research, a production simulator, finance, tasks and social. A sale on the site lowers the stock on all four sales channels, lands on the shipping board and emails the customer at every step. Zero retyping between site, stock and shipping.",
+              "id": "b1d45aff285c5"
+            },
+            {
+              "id": "b942a22f868db",
+              "type": "image",
+              "src": "assets/work/lerdo-plataforma/painel.webp",
+              "caption": "",
+              "alt": "Panel screens: stock, shipping, support, research, simulator and social",
+              "w": 1600,
+              "h": 900,
+              "video": "assets/work/lerdo-plataforma/painel.mp4",
+              "poster": "assets/work/lerdo-plataforma/painel.webp",
+              "ratio": "1600/900"
+            },
+            {
+              "type": "text",
+              "text": "Design rules came from the operation. Details open in place, in modals over the board, instead of sending people to a new screen. Color states the stock on the component itself: in stock, last one, sold out. The shipping board has 4 columns: the card grows into the packing check, the shipping papers print from the order, and moving a card to Sent asks for the tracking code.",
+              "id": "b9f538e313522"
+            },
+            {
+              "id": "b4804b08002ba",
+              "type": "image",
+              "src": "assets/work/lerdo-plataforma/expedicao.webp",
+              "caption": "",
+              "alt": "Shipping board: packing check, papers printed from the order, tracking and one email per step",
+              "w": 1600,
+              "h": 900,
+              "video": "assets/work/lerdo-plataforma/expedicao.mp4",
+              "poster": "assets/work/lerdo-plataforma/expedicao.webp",
+              "ratio": "1600/900"
+            },
+            {
+              "id": "bdf03d56172ce",
+              "type": "image",
+              "src": "assets/work/lerdo-plataforma/estados.webp",
+              "caption": "",
+              "alt": "Stock states on the size row: in stock, last one, sold out",
+              "w": 1600,
+              "h": 900,
+              "video": "assets/work/lerdo-plataforma/estados.mp4",
+              "poster": "assets/work/lerdo-plataforma/estados.webp",
+              "ratio": "1600/900"
+            }
+          ],
+          "stats": [
+            {
+              "value": "33",
+              "label": "fronts in 6 groups, one login"
+            },
+            {
+              "value": "0",
+              "label": "retyping between site, stock and shipping"
+            },
+            {
+              "value": "1",
+              "label": "stock for four sales channels"
+            }
+          ]
+        },
+        {
+          "id": "lerdo-3",
+          "title": "AI first",
+          "meta": "",
+          "hoverImages": [],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "AI is part of the product, not a feature on top. Claude connects straight to the store through Cérebro LERDO, an MCP connector with 12 tools and OAuth sign-in. It reads orders, stock, tasks and the 382-note knowledge base behind every decision, and it creates and closes tasks for the team.",
+              "id": "b24f63eebc74f"
+            },
+            {
+              "id": "b2cc0e1b0c848",
+              "type": "image",
+              "src": "assets/work/lerdo-plataforma/claude.webp",
+              "caption": "",
+              "alt": "The panel talking to Claude, then the Social routine that researches, writes and schedules",
+              "w": 1600,
+              "h": 900,
+              "video": "assets/work/lerdo-plataforma/claude.mp4",
+              "poster": "assets/work/lerdo-plataforma/claude.webp",
+              "ratio": "1600/900"
+            },
+            {
+              "type": "text",
+              "text": "Routines do the repetitive work, people approve. In Social, a Claude routine researches, drafts posts with images and builds the content roadmap, and nothing goes out without an ok. Research agents mapped 22 brands before the first piece was produced. The platform itself was designed and built with Claude Code: from first commit to checkout live in about a month.",
+              "id": "b118dc5267e0b"
+            },
+            {
+              "id": "be6fafc87e195",
+              "type": "image",
+              "src": "assets/work/lerdo-plataforma/tela-social-posts.webp",
+              "caption": "",
+              "alt": "Social: posts drafted by the routine, waiting for approval",
+              "w": 1600,
+              "h": 900
+            }
+          ],
+          "stats": [
+            {
+              "value": "12",
+              "label": "tools Claude uses inside the store"
+            },
+            {
+              "value": "382",
+              "label": "notes in the knowledge base"
+            },
+            {
+              "value": "22",
+              "label": "brands analyzed before producing"
+            }
+          ]
+        },
+        {
+          "id": "lerdo-4",
+          "title": "Own API, built to sell",
+          "meta": "",
+          "hoverImages": [],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "The platform is headless: 207 API endpoints over 55 data models, and the storefront at lerdo.cc is just one client of that API. Another company can plug in its own site, app or marketplace and keep stock, orders, Pix and card payments, shipping and customers in one back office.",
+              "id": "baed1bfe21c32"
+            },
+            {
+              "id": "b9d437560de2d",
+              "type": "image",
+              "src": "assets/work/lerdo-plataforma/um-lugar-so.webp",
+              "caption": "",
+              "alt": "One stock behind four sales channels: every piece of data lives in one place",
+              "w": 1600,
+              "h": 900,
+              "video": "assets/work/lerdo-plataforma/um-lugar-so.mp4",
+              "poster": "assets/work/lerdo-plataforma/um-lugar-so.webp",
+              "ratio": "1600/900"
+            },
+            {
+              "type": "text",
+              "text": "Built as a product, not a one-off. Permissions by area (orders, finance, suppliers, sales), team invites and sales channels are settings, and each company runs its own instance. LERDO is already the third business running on the same core. Running it costs 87% less per month than the cheapest ready-made platform.",
+              "id": "b0197ddc18c80"
+            },
+            {
+              "id": "b5a1a185f2628",
+              "type": "image",
+              "src": "assets/work/lerdo-plataforma/numeros.webp",
+              "caption": "",
+              "alt": "The numbers: R$300–900k to build, 26 tools into one login, 22 brands analyzed, zero retyping, one stock for four channels, 87% less per month",
+              "w": 1600,
+              "h": 900
+            }
+          ],
+          "stats": [
+            {
+              "value": "207",
+              "label": "API endpoints"
+            },
+            {
+              "value": "55",
+              "label": "data models"
+            },
+            {
+              "value": "−87%",
+              "label": "a month vs the cheapest ready-made platform"
+            }
+          ]
+        },
+        {
+          "id": "lerdo-5",
+          "title": "Tested and live",
+          "meta": "",
+          "hoverImages": [],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "Live in production at lerdo.cc, with checkout, customer accounts and payments on. 216 automated checks guard what can’t break: checkout, Pix and card, payment webhooks against a fake gateway, tracking across carriers, ID validation and the support bot on WhatsApp and Instagram.",
+              "id": "b43520518109b"
+            },
+            {
+              "id": "b872061fd0ca8",
+              "type": "image",
+              "src": "assets/work/lerdo-plataforma/atendimento.webp",
+              "caption": "",
+              "alt": "Support on WhatsApp and Instagram in one inbox, with the bot answering shipping and delivery time",
+              "w": 1600,
+              "h": 900,
+              "video": "assets/work/lerdo-plataforma/atendimento.mp4",
+              "poster": "assets/work/lerdo-plataforma/atendimento.webp",
+              "ratio": "1600/900"
+            },
+            {
+              "type": "text",
+              "text": "Two security and privacy (LGPD) audits, one of the back office and one of the storefront, found no critical issue. Every public route has rate limits, every form checks its origin, access to customer data is logged, and people can export or delete their data. 118 commits since 19 October 2026, about three a day.",
+              "id": "b99c7bdc9e10b"
+            },
+            {
+              "id": "bd798003f8477",
+              "type": "image",
+              "src": "assets/work/lerdo-plataforma/tela-estoque.webp",
+              "caption": "",
+              "alt": "Stock: every product, size and photo, read live by the storefront",
+              "w": 1600,
+              "h": 900
+            }
+          ],
+          "stats": [
+            {
+              "value": "216",
+              "label": "automated checks"
+            },
+            {
+              "value": "0",
+              "label": "critical issues in 2 security audits"
+            },
+            {
+              "value": "~1 month",
+              "label": "from first commit to checkout live"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "remessa",
       "title": "Remessa Online",
       "meta": "Product Design Lead · Fintech growth",

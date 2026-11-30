@@ -558,6 +558,168 @@
           "alt": "A imagem pode conter: captura de tela, desenho e cartum"
         }
       }
+    },
+    "lerdo-plataforma": {
+      "meta": "E-commerce · Plataforma · AI-first · API própria · Design de produto",
+      "eyebrow": "Fundador · Design de produto e construção com IA · 2026",
+      "summary": "Uma plataforma de e-commerce e operação que desenhei e construí com IA para a LERDO, minha marca de roupa. Um login no lugar de 26 ferramentas, API própria, Claude conectado e no ar em lerdo.cc. Pensada desde o primeiro dia para ser vendida a outras empresas.",
+      "subprojects": {
+        "lerdo-1": {
+          "title": "O problema",
+          "stats": [
+            {
+              "value": "26 → 1",
+              "label": "ferramentas viram um login"
+            },
+            {
+              "value": "8",
+              "label": "plataformas comparadas antes"
+            },
+            {
+              "value": "R$300–900 mil",
+              "label": "para desenvolver no mercado"
+            }
+          ],
+          "blocks": {
+            "b72e5c8522cc1": {
+              "text": "Dados, automação e integração são onde o e-commerce pequeno quebra. Cada venda copiada para a planilha, o estoque baixado à mão em cada canal, alguém respondendo \"qual o frete?\" o dia todo. Cada tarefa mora numa ferramenta diferente, e ninguém vê o todo."
+            },
+            "bb8b06644911a": {
+              "alt": "O dia a dia de uma marca pequena, antes e depois da plataforma"
+            },
+            "b23f7995677a6": {
+              "text": "Pesquisa antes do código. Comparei 8 plataformas prontas (Shopify, Nuvemshop, Wix, WooCommerce e mais quatro) com o que a LERDO precisava e orcei o desenvolvimento: de R$300 mil a R$900 mil no mercado. Nenhuma juntava estoque, pedidos, atendimento e conteúdo num lugar só, então desenhei uma que junta."
+            }
+          }
+        },
+        "lerdo-2": {
+          "title": "Uma plataforma só",
+          "stats": [
+            {
+              "value": "33",
+              "label": "frentes em 6 grupos, um login"
+            },
+            {
+              "value": "0",
+              "label": "digitação entre site, estoque e envio"
+            },
+            {
+              "value": "1",
+              "label": "estoque para quatro canais"
+            }
+          ],
+          "blocks": {
+            "b1d45aff285c5": {
+              "text": "33 frentes em 6 grupos atrás de um login só: estoque, pedidos, expedição, atendimento, pesquisa, simulador de produção, financeiro, tarefas e social. Uma venda no site baixa o estoque nos quatro canais, cai no quadro da expedição e avisa quem comprou a cada passo. Zero digitação entre site, estoque e envio."
+            },
+            "b942a22f868db": {
+              "alt": "Telas do painel: estoque, expedição, atendimento, pesquisa, simulador e social"
+            },
+            "b9f538e313522": {
+              "text": "As regras de design vieram da operação. O detalhe abre no lugar, em modal sobre o quadro, em vez de mandar a pessoa para outra tela. A cor diz o estado do estoque no próprio componente: tem, último, esgotou. A expedição tem 4 colunas: o cartão cresce e vira a conferência, as folhas do envio saem do próprio pedido, e mudar o cartão para Enviado pede o rastreio."
+            },
+            "b4804b08002ba": {
+              "alt": "Quadro da expedição: conferência, folhas impressas do pedido, rastreio e um e-mail por passo"
+            },
+            "bdf03d56172ce": {
+              "alt": "Estados do estoque na linha de tamanho: tem, último, esgotou"
+            }
+          }
+        },
+        "lerdo-3": {
+          "title": "AI first",
+          "stats": [
+            {
+              "value": "12",
+              "label": "ferramentas que o Claude usa na loja"
+            },
+            {
+              "value": "382",
+              "label": "notas na base de conhecimento"
+            },
+            {
+              "value": "22",
+              "label": "marcas analisadas antes de produzir"
+            }
+          ],
+          "blocks": {
+            "b24f63eebc74f": {
+              "text": "A IA é parte do produto, não um recurso por cima. O Claude conversa direto com a loja pelo Cérebro LERDO, um conector MCP com 12 ferramentas e login por OAuth. Ele lê pedidos, estoque, tarefas e a base de 382 notas por trás de cada decisão, e cria e conclui tarefas para o time."
+            },
+            "b2cc0e1b0c848": {
+              "alt": "O painel conversando com o Claude e a rotina do Social, que pesquisa, escreve e agenda"
+            },
+            "b118dc5267e0b": {
+              "text": "As rotinas fazem o trabalho repetitivo, e as pessoas aprovam. No Social, uma rotina do Claude pesquisa, escreve posts com imagem e monta o roadmap de conteúdo, e nada sai sem o ok. Agentes de pesquisa mapearam 22 marcas antes da primeira peça ser produzida. A própria plataforma foi desenhada e construída com o Claude Code: do primeiro commit ao checkout no ar em cerca de um mês."
+            },
+            "be6fafc87e195": {
+              "alt": "Social: posts escritos pela rotina, esperando aprovação"
+            }
+          }
+        },
+        "lerdo-4": {
+          "title": "API própria, feita para vender",
+          "stats": [
+            {
+              "value": "207",
+              "label": "endpoints na API"
+            },
+            {
+              "value": "55",
+              "label": "modelos de dados"
+            },
+            {
+              "value": "−87%",
+              "label": "por mês frente à plataforma pronta mais barata"
+            }
+          ],
+          "blocks": {
+            "baed1bfe21c32": {
+              "text": "A plataforma é headless: 207 endpoints de API sobre 55 modelos de dados, e o site lerdo.cc é só um dos clientes dessa API. Outra empresa pluga o próprio site, app ou marketplace e mantém estoque, pedidos, pagamento por Pix e cartão, envio e clientes num back office só."
+            },
+            "b9d437560de2d": {
+              "alt": "Um estoque por trás de quatro canais de venda: cada dado mora num lugar só"
+            },
+            "b0197ddc18c80": {
+              "text": "Feita como produto, não como projeto único. Permissões por área (pedidos, financeiro, fornecedores, vendas), convites para o time e canais de venda são configuração, e cada empresa roda a própria instância. A LERDO já é a terceira empresa rodando sobre o mesmo núcleo. Rodar custa 87% menos por mês que a plataforma pronta mais barata."
+            },
+            "b5a1a185f2628": {
+              "alt": "Os números: R$300–900 mil para desenvolver, 26 ferramentas num login, 22 marcas analisadas, zero digitação, um estoque para quatro canais, 87% menos por mês"
+            }
+          }
+        },
+        "lerdo-5": {
+          "title": "Testada e no ar",
+          "stats": [
+            {
+              "value": "216",
+              "label": "verificações automáticas"
+            },
+            {
+              "value": "0",
+              "label": "falhas críticas em 2 auditorias de segurança"
+            },
+            {
+              "value": "~1 mês",
+              "label": "do primeiro commit ao checkout no ar"
+            }
+          ],
+          "blocks": {
+            "b43520518109b": {
+              "text": "No ar em produção em lerdo.cc, com checkout, conta de cliente e pagamento ligados. 216 verificações automáticas guardam o que não pode quebrar: checkout, Pix e cartão, webhooks de pagamento contra um gateway falso, rastreio de qualquer transportadora, validação de CPF e CNPJ e o robô do atendimento no WhatsApp e no Instagram."
+            },
+            "b872061fd0ca8": {
+              "alt": "Atendimento do WhatsApp e do Instagram numa caixa só, com o robô respondendo frete e prazo"
+            },
+            "b99c7bdc9e10b": {
+              "text": "Duas auditorias de segurança e privacidade (LGPD), uma do back office e outra do site, não acharam falha crítica. Toda rota pública tem limite de uso, todo formulário confere a origem, o acesso a dado de cliente fica registrado, e a pessoa pode exportar ou apagar os próprios dados. 118 commits desde 19 de outubro de 2026, cerca de três por dia."
+            },
+            "bd798003f8477": {
+              "alt": "Estoque: cada produto, tamanho e foto, lido ao vivo pelo site"
+            }
+          }
+        }
+      }
     }
   }
 }
