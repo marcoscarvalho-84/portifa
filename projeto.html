@@ -110,8 +110,10 @@ img{max-width:100%;display:block}
 .film-frame{position:relative;aspect-ratio:16/9;background:#050505;overflow:hidden}
 .film-still{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;
   transition:opacity .5s ease}
-.film-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
-.film-frame.live .film-still,.film-frame.live .film-play{opacity:0;pointer-events:none}
+.film-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0;
+  opacity:0;pointer-events:none;transition:opacity .6s ease}
+.film-frame.playing iframe{opacity:1;pointer-events:auto}
+.film-frame.live .film-play{opacity:0;pointer-events:none}
 .film-play{position:absolute;left:50%;top:50%;width:84px;height:84px;margin:-42px 0 0 -42px;
   border:0;border-radius:50%;background:rgba(245,244,240,.92);color:#050505;cursor:pointer;
   display:flex;align-items:center;justify-content:center;
@@ -386,7 +388,9 @@ function setupLoops(root){
    A case with a film carries `videoCase: { youtube: "<id or link>", label }`.
    It sits right under the title. Nothing from YouTube loads with the page:
    the frame shows YouTube's own still until the film is on screen, and only
-   then the player comes in and starts. Browsers only allow a page to start a
+   then the player comes in and starts. The still stays up while the player
+   loads and only gives way once the film is really playing (no black frame
+   in between). Browsers only allow a page to start a
    video by itself without sound, so it starts muted and the player's own
    button brings the sound in. It pauses when you scroll past it and picks up
    again when you come back. Reduced motion: no autoplay, it waits for a click. */
@@ -424,11 +428,39 @@ function setupFilm(root){
   if (!frame) return;
   const id = frame.dataset.yt;
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  let iframe = null;
-  const send = (func) => {
-    if (iframe && iframe.contentWindow)
-      iframe.contentWindow.postMessage(JSON.stringify({ event: 'command', func, args: [] }), '*');
+  let iframe = null, heard = false, started = false, shown = false;
+  const timers = [];
+  const post = (msg) => {
+    if (iframe && iframe.contentWindow) iframe.contentWindow.postMessage(JSON.stringify(msg), '*');
   };
+  const send = (func) => post({ event: 'command', func, args: [] });
+  /* the player fades in over the still only when it is playing */
+  const show = () => {
+    if (shown) return;
+    shown = true;
+    frame.classList.add('playing');
+    timers.forEach(clearTimeout);
+  };
+  /* YouTube reports its state only after a "listening" handshake */
+  window.addEventListener('message', e => {
+    if (!iframe || e.source !== iframe.contentWindow) return;
+    let d;
+    try { d = typeof e.data === 'string' ? JSON.parse(e.data) : e.data; } catch (_) { return; }
+    if (!d || !d.event) return;
+    heard = true;
+    if (d.event === 'onReady'){
+      post({ event: 'command', func: 'addEventListener', args: ['onStateChange'] });
+      /* autoplay refused: the player sits unstarted, so hand over its own play button */
+      timers.push(setTimeout(() => { if (!started) show(); }, 3000));
+    }
+    /* the films have no speech: YouTube's auto captions only invent words from the music */
+    const noCaptions = () => post({ event: 'command', func: 'unloadModule', args: ['captions'] });
+    if (d.event === 'apiInfoDelivery' && d.info && (d.info.namespaces || []).includes('captions')) noCaptions();
+    const st = d.event === 'onStateChange' ? d.info
+             : (d.event === 'infoDelivery' && d.info) ? d.info.playerState : undefined;
+    if (st === 3 || st === 1) started = true;   /* buffering or playing */
+    if (st === 1){ if (!shown) noCaptions(); show(); }
+  });
   const load = (withSound) => {
     if (iframe) return;
     const q = new URLSearchParams({
@@ -442,6 +474,17 @@ function setupFilm(root){
     iframe.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
     iframe.allowFullscreen = true;
     iframe.referrerPolicy = 'strict-origin-when-cross-origin';
+    iframe.addEventListener('load', () => {
+      let n = 0;
+      const hello = () => {
+        if (heard || shown || ++n > 40) return;
+        post({ event: 'listening', id: 1, channel: 'widget' });
+        timers.push(setTimeout(hello, 250));
+      };
+      hello();
+      /* whatever happens, the still never holds longer than this */
+      timers.push(setTimeout(show, 12000));
+    });
     frame.appendChild(iframe);
     frame.classList.add('live');
   };
