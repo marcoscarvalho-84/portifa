@@ -79,7 +79,7 @@ function cardHTML(p) {
 
     mounts.forEach(mount => {
       const wantCraft = mount.dataset.catalog === 'craft';
-      let list = d.projects.filter(p => p.visible !== false && !!p.secondary === wantCraft);
+      let list = d.projects.filter(p => p.visible !== false && p.division !== 'solutions' && !!p.secondary === wantCraft);
       const limit = parseInt(mount.dataset.limit || '', 10);
       if (limit > 0) list = list.slice(0, limit);
       if (!list.length) return;

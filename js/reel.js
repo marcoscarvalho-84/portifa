@@ -342,8 +342,12 @@ const getReels = fetch('data/reels.json', { cache: 'no-cache' }).then(r => (r.ok
 Promise.all([getProjects, getReels]).then(([d, reels]) => {
   if (!d || !Array.isArray(d.projects) || !mounts.length) return;
   mounts.forEach(mount => {
-    const wantCraft = mount.dataset.reels === 'craft';
-    const list = d.projects.filter(p => p.visible !== false && !!p.secondary === wantCraft);
+    /* three divisions: solutions are marked "division":"solutions"; the rest
+       split by the CMS's secondary flag (false = product, true = craft) */
+    const kind = mount.dataset.reels;
+    const list = d.projects.filter(p => p.visible !== false && (kind === 'solutions'
+      ? p.division === 'solutions'
+      : p.division !== 'solutions' && !!p.secondary === (kind === 'craft')));
     mount.innerHTML = list.map((p, i) => reelHTML(p, i + 1, reels)).join('');
   });
   const all = [...document.querySelectorAll('.reel')];

@@ -366,6 +366,98 @@
     "video": "assets/work/lerdo-plataforma/claude.mp4",
     "poster": "assets/work/lerdo-plataforma/claude.webp"
    }
+  ],
+  "radar-de-vagas": [
+   {
+    "src": "assets/systems/radar/hl-radar.webp",
+    "r": 1.778,
+    "video": "assets/systems/radar/hl-radar.mp4",
+    "poster": "assets/systems/radar/hl-radar.webp"
+   },
+   {
+    "src": "assets/systems/radar/hl-faz.webp",
+    "r": 1.778,
+    "video": "assets/systems/radar/hl-faz.mp4",
+    "poster": "assets/systems/radar/hl-faz.webp"
+   },
+   {
+    "src": "assets/systems/radar/hl-etapas.webp",
+    "r": 1.778,
+    "video": "assets/systems/radar/hl-etapas.mp4",
+    "poster": "assets/systems/radar/hl-etapas.webp"
+   },
+   {
+    "src": "assets/systems/radar/tela-ia.webp",
+    "r": 1.778
+   },
+   {
+    "src": "assets/systems/radar/hl-app.webp",
+    "r": 1.778,
+    "video": "assets/systems/radar/hl-app.mp4",
+    "poster": "assets/systems/radar/hl-app.webp"
+   }
+  ],
+  "decomposer": [
+   {
+    "src": "assets/systems/decomposer/hl-home.webp",
+    "r": 1.778,
+    "video": "assets/systems/decomposer/hl-home.mp4",
+    "poster": "assets/systems/decomposer/hl-home.webp"
+   },
+   {
+    "src": "assets/systems/decomposer/hl-musica.webp",
+    "r": 1.778,
+    "video": "assets/systems/decomposer/hl-musica.mp4",
+    "poster": "assets/systems/decomposer/hl-musica.webp"
+   },
+   {
+    "src": "assets/systems/decomposer/hl-biblioteca.webp",
+    "r": 1.778,
+    "video": "assets/systems/decomposer/hl-biblioteca.mp4",
+    "poster": "assets/systems/decomposer/hl-biblioteca.webp"
+   },
+   {
+    "src": "assets/systems/decomposer/hl-fundamentos.webp",
+    "r": 1.778,
+    "video": "assets/systems/decomposer/hl-fundamentos.mp4",
+    "poster": "assets/systems/decomposer/hl-fundamentos.webp"
+   },
+   {
+    "src": "assets/systems/decomposer/tela-musica.webp",
+    "r": 1.778
+   }
+  ],
+  "analise-de-espaco": [
+   {
+    "src": "assets/systems/analise/app-visao.webp",
+    "r": 1.778,
+    "video": "assets/systems/analise/app-visao.mp4",
+    "poster": "assets/systems/analise/app-visao.webp"
+   },
+   {
+    "src": "assets/systems/analise/app-secoes.webp",
+    "r": 1.778,
+    "video": "assets/systems/analise/app-secoes.mp4",
+    "poster": "assets/systems/analise/app-secoes.webp"
+   },
+   {
+    "src": "assets/systems/analise/app-caches.webp",
+    "r": 1.778,
+    "video": "assets/systems/analise/app-caches.mp4",
+    "poster": "assets/systems/analise/app-caches.webp"
+   },
+   {
+    "src": "assets/systems/analise/app-historico.webp",
+    "r": 1.778,
+    "video": "assets/systems/analise/app-historico.mp4",
+    "poster": "assets/systems/analise/app-historico.webp"
+   },
+   {
+    "src": "assets/systems/analise/app-livre85.webp",
+    "r": 1.778,
+    "video": "assets/systems/analise/app-livre85.mp4",
+    "poster": "assets/systems/analise/app-livre85.webp"
+   }
   ]
  }
 }

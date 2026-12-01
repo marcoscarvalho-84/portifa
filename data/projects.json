@@ -3442,6 +3442,669 @@
         }
       ],
       "subprojects": []
+    },
+    {
+      "id": "radar-de-vagas",
+      "title": "Radar de Vagas",
+      "division": "solutions",
+      "meta": "Open source · AI agent · Mac app · Product design",
+      "eyebrow": "Solution 01 · Designed and built with Claude Code · 2026",
+      "summary": "A job-search routine that runs on your own computer: it scans openings, scores each one against your real experience and prepares the application, and stops for you at every decision. Open source, with a Mac app.",
+      "subprojects": [
+        {
+          "id": "radar-1",
+          "title": "The problem",
+          "meta": "",
+          "hoverImages": [],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "Applying is easy. Applying well is rare. Looking for my next role, I saw almost all my time going into the manual part (finding openings, reading them, rewriting a CV) and very little into deciding. So I built a routine that does the heavy lifting and leaves the choosing to me.",
+              "id": "b7e39034c9919"
+            },
+            {
+              "id": "b55df72d61bb7",
+              "type": "image",
+              "src": "assets/systems/radar/hl-radar.webp",
+              "caption": "",
+              "alt": "The radar sweeps, scores every opening and stops: it finds, you decide",
+              "w": 1600,
+              "h": 900,
+              "video": "assets/systems/radar/hl-radar.mp4",
+              "poster": "assets/systems/radar/hl-radar.webp",
+              "ratio": "1600/900"
+            },
+            {
+              "id": "b2311e1571645",
+              "type": "image",
+              "src": "assets/systems/radar/abertura.webp",
+              "caption": "",
+              "alt": "Radar de Vagas opening",
+              "w": 720,
+              "h": 900,
+              "video": "assets/systems/radar/abertura.mp4",
+              "poster": "assets/systems/radar/abertura.webp",
+              "ratio": "720/900"
+            }
+          ],
+          "stats": [
+            {
+              "value": "235",
+              "label": "openings scored in real use"
+            },
+            {
+              "value": "0–100",
+              "label": "fit score, always with the reason"
+            },
+            {
+              "value": "1",
+              "label": "tailored CV per role, one page"
+            }
+          ]
+        },
+        {
+          "id": "radar-2",
+          "title": "How it works",
+          "meta": "",
+          "hoverImages": [],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "Four stages, and none of them decides for you. It scans public job listings with no account, filters out what is off-target in code, and scores what is left from 0 to 100 with the reason: domain 25, seniority 20, entry 20, scope 20, model 15. For the best ones it checks the opening is still live, researches the company, brings a salary with its source and writes a one-page CV for the role.",
+              "id": "ba4e6f59e0cfc"
+            },
+            {
+              "id": "b8485c877f324",
+              "type": "image",
+              "src": "assets/systems/radar/hl-faz.webp",
+              "caption": "",
+              "alt": "Scan, score, research, write the CV, show who to contact, follow the process",
+              "w": 1600,
+              "h": 900,
+              "video": "assets/systems/radar/hl-faz.mp4",
+              "poster": "assets/systems/radar/hl-faz.webp",
+              "ratio": "1600/900"
+            },
+            {
+              "id": "ba59d02297f03",
+              "type": "image",
+              "src": "assets/systems/radar/hl-etapas.webp",
+              "caption": "",
+              "alt": "Four stages, and none of them decides for you",
+              "w": 1600,
+              "h": 900,
+              "video": "assets/systems/radar/hl-etapas.mp4",
+              "poster": "assets/systems/radar/hl-etapas.webp",
+              "ratio": "1600/900"
+            },
+            {
+              "id": "bc535edc0933b",
+              "type": "image",
+              "src": "assets/systems/radar/05-nota-de-fit.webp",
+              "caption": "",
+              "alt": "A fit score from 0 to 100, with the reason",
+              "w": 720,
+              "h": 900
+            }
+          ],
+          "stats": [
+            {
+              "value": "7",
+              "label": "Claude Code skills, one per stage"
+            },
+            {
+              "value": "5",
+              "label": "weighted criteria behind every score"
+            },
+            {
+              "value": "2",
+              "label": "openings worked in depth per day"
+            }
+          ]
+        },
+        {
+          "id": "radar-3",
+          "title": "AI with a human in the loop",
+          "meta": "",
+          "hoverImages": [],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "It runs on the AI you already pay for, Claude Code or Codex, with tools limited to reading, writing, web search and its own commands. Nothing public happens on its own: every application waits for your approval on a local dashboard and a final ok, and passwords, captchas and documents always stay with you. An empty field in the settings means ask, never guess.",
+              "id": "b86e874e3fc4f"
+            },
+            {
+              "id": "b7d498eb77af9",
+              "type": "image",
+              "src": "assets/systems/radar/tela-ia.webp",
+              "caption": "",
+              "alt": "With the AI you already pay for: Claude Code or Codex",
+              "w": 1600,
+              "h": 900
+            },
+            {
+              "id": "bacfebe51cd9d",
+              "type": "image",
+              "src": "assets/systems/radar/09-nada-sai-sem-ok.webp",
+              "caption": "",
+              "alt": "Nothing goes out without your ok",
+              "w": 720,
+              "h": 900
+            }
+          ],
+          "stats": [
+            {
+              "value": "0",
+              "label": "actions without your ok"
+            },
+            {
+              "value": "2",
+              "label": "AIs it runs on: Claude Code and Codex"
+            },
+            {
+              "value": "Local",
+              "label": "your data stays on your computer"
+            }
+          ]
+        },
+        {
+          "id": "radar-4",
+          "title": "Tested, open and in use",
+          "meta": "",
+          "hoverImages": [],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "111 automated tests, all passing (30 Nov 2026). MIT-licensed code on GitHub (github.com/marcoscarvalho-84/radar-de-vagas), a Mac app for macOS 12 or newer on Apple Silicon and Intel, and a site to download it (radar-de-vagas-mac.vercel.app). An end-to-end run by someone else turned into 9 changes, and accessibility is built in: Atkinson Hyperlegible, red alerts written out instead of colored backgrounds, charts with a table version.",
+              "id": "b2f68f2e1af19"
+            },
+            {
+              "id": "b1ba0dc63430b",
+              "type": "image",
+              "src": "assets/systems/radar/hl-app.webp",
+              "caption": "",
+              "alt": "A Mac app: no Terminal, no browser, no account",
+              "w": 1600,
+              "h": 900,
+              "video": "assets/systems/radar/hl-app.mp4",
+              "poster": "assets/systems/radar/hl-app.webp",
+              "ratio": "1600/900"
+            },
+            {
+              "id": "b7216a39767a5",
+              "type": "image",
+              "src": "assets/systems/radar/02-o-que-e.webp",
+              "caption": "",
+              "alt": "What Radar de Vagas is",
+              "w": 720,
+              "h": 900
+            }
+          ],
+          "stats": [
+            {
+              "value": "111/111",
+              "label": "automated tests passing"
+            },
+            {
+              "value": "macOS 12+",
+              "label": "Apple Silicon and Intel"
+            },
+            {
+              "value": "MIT",
+              "label": "open source license"
+            }
+          ]
+        }
+      ],
+      "secondary": false,
+      "visible": true,
+      "source": "internal",
+      "featured": false,
+      "behanceUrl": "",
+      "tools": [],
+      "cover": null,
+      "firstImage": null,
+      "blocks": [],
+      "stats": [],
+      "hoverImages": [
+        "assets/systems/radar/hl-radar.webp"
+      ]
+    },
+    {
+      "id": "decomposer",
+      "title": "Decomposer",
+      "division": "solutions",
+      "meta": "Live · AI · Web Audio · WebGL · Product design",
+      "eyebrow": "Solution 02 · Designed and built with AI · 2026",
+      "summary": "Paste a song and it comes apart in layers: the style, the minimal layers, the arrangement and how to rebuild the sound with only what ships in Ableton Live. Live and free to use at decomposer-lake.vercel.app.",
+      "subprojects": [
+        {
+          "id": "decomp-1",
+          "title": "The idea",
+          "meta": "",
+          "hoverImages": [],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "People learning electronic music learn by taking tracks apart, and that takes ears they do not have yet. Decomposer reads the song and hands back the parts: style, tempo and key, 4 to 7 minimal layers from low to high, each in its frequency band with a 16-step pattern, the typical arrangement, and the path to rebuild each layer in Ableton Live 12 with native instruments and effects only.",
+              "id": "be32fc5d6b196"
+            },
+            {
+              "id": "b0ff9eb616920",
+              "type": "image",
+              "src": "assets/systems/decomposer/hl-home.webp",
+              "caption": "",
+              "alt": "Paste a song. It comes apart in layers.",
+              "w": 1600,
+              "h": 900,
+              "video": "assets/systems/decomposer/hl-home.mp4",
+              "poster": "assets/systems/decomposer/hl-home.webp",
+              "ratio": "1600/900"
+            },
+            {
+              "id": "bab4330f0fd6e",
+              "type": "image",
+              "src": "assets/systems/decomposer/01-identifica.webp",
+              "caption": "",
+              "alt": "A song identified from its link: tempo, key, Camelot code and energy",
+              "w": 720,
+              "h": 900
+            }
+          ],
+          "stats": [
+            {
+              "value": "4–7",
+              "label": "minimal layers per song"
+            },
+            {
+              "value": "36",
+              "label": "songs in the shared library"
+            },
+            {
+              "value": "33",
+              "label": "artists so far"
+            }
+          ]
+        },
+        {
+          "id": "decomp-2",
+          "title": "How it works",
+          "meta": "",
+          "hoverImages": [],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "Paste a link from YouTube, Spotify, SoundCloud or Bandcamp. Gemini researches the track with Google Search and returns a structured analysis; the sources on screen are the ones the search actually returned, and without them the analysis is marked as estimated. Everything after that runs in the browser with no AI: a sketch of the layers synthesized with Web Audio, a ready-to-open Live project (.als), the player and the artist photo.",
+              "id": "ba20ec7eb45b6"
+            },
+            {
+              "id": "b6d3d13889213",
+              "type": "image",
+              "src": "assets/systems/decomposer/hl-musica.webp",
+              "caption": "",
+              "alt": "One song, screen by screen: category, layers, arrangement",
+              "w": 1600,
+              "h": 900,
+              "video": "assets/systems/decomposer/hl-musica.mp4",
+              "poster": "assets/systems/decomposer/hl-musica.webp",
+              "ratio": "1600/900"
+            },
+            {
+              "id": "b75914b41496c",
+              "type": "image",
+              "src": "assets/systems/decomposer/02-camadas.webp",
+              "caption": "",
+              "alt": "The minimal layers, each a 16-step pattern inside its frequency band",
+              "w": 720,
+              "h": 900
+            },
+            {
+              "id": "bd9a4b367268d",
+              "type": "image",
+              "src": "assets/systems/decomposer/03-arranjo.webp",
+              "caption": "",
+              "alt": "The typical arrangement, part by part",
+              "w": 720,
+              "h": 900
+            }
+          ],
+          "stats": [
+            {
+              "value": "213",
+              "label": "layers mapped across the library"
+            },
+            {
+              "value": "8",
+              "label": "API endpoints"
+            },
+            {
+              "value": ".als",
+              "label": "Live project generated in the browser"
+            }
+          ]
+        },
+        {
+          "id": "decomp-3",
+          "title": "AI to learn, not to make music",
+          "meta": "",
+          "hoverImages": [],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "This is not AI music: it uses AI to learn the fundamentals and techniques of electronic music. The sketch says plainly it is not the separated track, nothing plays on its own when the site opens, and every song lands on a shared musical spectrum, an octagon with eight poles placed by rule from its attributes. A fundamentals section tells the story from the Theremin to today in 11 screens.",
+              "id": "b13384c8106a9"
+            },
+            {
+              "id": "bd3e75aa8ef4d",
+              "type": "image",
+              "src": "assets/systems/decomposer/hl-biblioteca.webp",
+              "caption": "",
+              "alt": "The library: every song on a musical spectrum with eight poles",
+              "w": 1600,
+              "h": 900,
+              "video": "assets/systems/decomposer/hl-biblioteca.mp4",
+              "poster": "assets/systems/decomposer/hl-biblioteca.webp",
+              "ratio": "1600/900"
+            },
+            {
+              "id": "bedab0586a691",
+              "type": "image",
+              "src": "assets/systems/decomposer/hl-fundamentos.webp",
+              "caption": "",
+              "alt": "Fundamentals: how electronic music was born",
+              "w": 1600,
+              "h": 900,
+              "video": "assets/systems/decomposer/hl-fundamentos.mp4",
+              "poster": "assets/systems/decomposer/hl-fundamentos.webp",
+              "ratio": "1600/900"
+            },
+            {
+              "id": "b07c6aec2907c",
+              "type": "image",
+              "src": "assets/systems/decomposer/04-biblioteca.webp",
+              "caption": "",
+              "alt": "Every analysed song placed on an octagon of eight musical poles",
+              "w": 720,
+              "h": 900
+            }
+          ],
+          "stats": [
+            {
+              "value": "8",
+              "label": "poles on the musical spectrum"
+            },
+            {
+              "value": "11",
+              "label": "screens of fundamentals"
+            },
+            {
+              "value": "PT/EN",
+              "label": "the whole interface, analyses included"
+            }
+          ]
+        },
+        {
+          "id": "decomp-4",
+          "title": "Live, with a cost ceiling",
+          "meta": "",
+          "hoverImages": [],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "Live on Vercel since 25 Nov 2026, built in 22 commits over three days: about 10,800 lines of plain Python, JavaScript, WebGL2, Web Audio and three.js, no framework. New analyses are capped at 60 a month; songs already in the library do not count, and the same song from another link reuses its analysis.",
+              "id": "ba0346621b9f8"
+            },
+            {
+              "id": "bb1c2b570c0dc",
+              "type": "image",
+              "src": "assets/systems/decomposer/tela-musica.webp",
+              "caption": "",
+              "alt": "A song page: Witchcraft, by Pendulum",
+              "w": 1600,
+              "h": 900
+            },
+            {
+              "id": "b640c9f4aa351",
+              "type": "image",
+              "src": "assets/systems/decomposer/abertura.webp",
+              "caption": "",
+              "alt": "Decomposer opening",
+              "w": 720,
+              "h": 900,
+              "video": "assets/systems/decomposer/abertura.mp4",
+              "poster": "assets/systems/decomposer/abertura.webp",
+              "ratio": "720/900"
+            }
+          ],
+          "stats": [
+            {
+              "value": "22",
+              "label": "commits in three days"
+            },
+            {
+              "value": "60",
+              "label": "new analyses a month, capped"
+            },
+            {
+              "value": "~10.8k",
+              "label": "lines, no framework"
+            }
+          ]
+        }
+      ],
+      "secondary": false,
+      "visible": true,
+      "source": "internal",
+      "featured": false,
+      "behanceUrl": "",
+      "tools": [],
+      "cover": null,
+      "firstImage": null,
+      "blocks": [],
+      "stats": [],
+      "hoverImages": [
+        "assets/systems/decomposer/hl-home.webp"
+      ]
+    },
+    {
+      "id": "analise-de-espaco",
+      "title": "Análise de Espaço",
+      "division": "solutions",
+      "meta": "Open source · Mac app · Python · Swift · Product design",
+      "eyebrow": "Solution 03 · Designed and built with Claude Code · 2026",
+      "summary": "A Mac app that finds what takes space without use, checks Dropbox and cleans only what you approve, item by item. On its first run, my Mac went from 4 GB to 85 GB free in 24 minutes.",
+      "subprojects": [
+        {
+          "id": "analise-1",
+          "title": "The problem",
+          "meta": "",
+          "hoverImages": [],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "Deleting is easy. Deleting well is rare. My Mac was down to 4 GB free, and the hard part was not deleting: it was knowing what could go without breaking anything. So I built a tool that looks at everything taking space and shows what no longer serves you, its size, its risk and why, and leaves the decision to you.",
+              "id": "bbcb1328b0f38"
+            },
+            {
+              "id": "bed40c55667eb",
+              "type": "image",
+              "src": "assets/systems/analise/app-visao.webp",
+              "caption": "",
+              "alt": "Overview: 4.1 GB free, and 53.8 GB that can go now with no risk",
+              "w": 1600,
+              "h": 900,
+              "video": "assets/systems/analise/app-visao.mp4",
+              "poster": "assets/systems/analise/app-visao.webp",
+              "ratio": "1600/900"
+            },
+            {
+              "id": "b60474af0cbb4",
+              "type": "image",
+              "src": "assets/systems/analise/app-livre85.webp",
+              "caption": "",
+              "alt": "After cleaning: 85 GB free",
+              "w": 1600,
+              "h": 900,
+              "video": "assets/systems/analise/app-livre85.mp4",
+              "poster": "assets/systems/analise/app-livre85.webp",
+              "ratio": "1600/900"
+            },
+            {
+              "id": "b273c7592a04b",
+              "type": "image",
+              "src": "assets/systems/analise/app-dropbox.webp",
+              "caption": "",
+              "alt": "Dropbox: 11,634 conflicted copies and what each folder takes",
+              "w": 1600,
+              "h": 900
+            }
+          ],
+          "stats": [
+            {
+              "value": "4 → 85 GB",
+              "label": "free on the first run"
+            },
+            {
+              "value": "24 min",
+              "label": "from analysis to a clean Mac"
+            },
+            {
+              "value": "11,693",
+              "label": "Dropbox files cleared, 26 GB of quota"
+            }
+          ]
+        },
+        {
+          "id": "analise-2",
+          "title": "How it works",
+          "meta": "",
+          "hoverImages": [],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "Four stages, and none of them decides for you. It reads the disk with macOS’s own tools, touching nothing. Every item gets an ID, a group, one of 4 labels (Safe, Review, Your call, Info) and a reason. Cleaning only simulates until you confirm; it refuses 22 essential folders, never follows links, skips anything whose app is open and logs every move. Approving takes two clicks: the first shows exactly what goes, the second confirms.",
+              "id": "b74d244f74f57"
+            },
+            {
+              "id": "bd883afbd3d1c",
+              "type": "image",
+              "src": "assets/systems/analise/app-secoes.webp",
+              "caption": "",
+              "alt": "Every group in one place: system, caches, apps, Dropbox, history",
+              "w": 1600,
+              "h": 900,
+              "video": "assets/systems/analise/app-secoes.mp4",
+              "poster": "assets/systems/analise/app-secoes.webp",
+              "ratio": "1600/900"
+            },
+            {
+              "id": "bfaaeaea7e83a",
+              "type": "image",
+              "src": "assets/systems/analise/app-caches.webp",
+              "caption": "",
+              "alt": "An item opened: the reason, the details and the button that deletes it",
+              "w": 1600,
+              "h": 900,
+              "video": "assets/systems/analise/app-caches.mp4",
+              "poster": "assets/systems/analise/app-caches.webp",
+              "ratio": "1600/900"
+            }
+          ],
+          "stats": [
+            {
+              "value": "7",
+              "label": "kinds of clutter it looks for"
+            },
+            {
+              "value": "4",
+              "label": "risk labels on every item"
+            },
+            {
+              "value": "22",
+              "label": "essential folders it refuses to touch"
+            }
+          ]
+        },
+        {
+          "id": "analise-3",
+          "title": "A Mac app anyone can use",
+          "meta": "",
+          "hoverImages": [],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "Download the .dmg, drag it to Applications and open it: no Claude, Python or Terminal needed. The native app is Swift with a web view and its own Python inside, with no network access, and the bridge only accepts two commands, analyze and clean. Free space sits in the menu bar and it warns above 90% full. Designed and built with Claude Code, on the Radar de Vagas design system: yellow only for action, red only as a written alert.",
+              "id": "b7c0d5262f645"
+            },
+            {
+              "id": "b51e98f1e7434",
+              "type": "image",
+              "src": "assets/systems/analise/app-historico.webp",
+              "caption": "",
+              "alt": "History: free space after each run, and everything already done",
+              "w": 1600,
+              "h": 900,
+              "video": "assets/systems/analise/app-historico.mp4",
+              "poster": "assets/systems/analise/app-historico.webp",
+              "ratio": "1600/900"
+            }
+          ],
+          "stats": [
+            {
+              "value": "21 MB",
+              "label": "one download"
+            },
+            {
+              "value": "2",
+              "label": "commands the app can run"
+            },
+            {
+              "value": "macOS 12+",
+              "label": "Apple Silicon and Intel"
+            }
+          ]
+        },
+        {
+          "id": "analise-4",
+          "title": "Open and running",
+          "meta": "",
+          "hoverImages": [],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "The engine is open source on GitHub (github.com/marcoscarvalho-84/analise-de-espaco), the download site has been live since 25 Nov 2026 (analise-de-espaco.vercel.app), and there is also a version that runs inside the Claude app. Everything runs on your Mac and nothing is sent anywhere. About 5,800 lines written for it: Python, interface, Swift and the site.",
+              "id": "b2033b510d838"
+            }
+          ],
+          "stats": [
+            {
+              "value": "0",
+              "label": "data sent anywhere"
+            },
+            {
+              "value": "~5.8k",
+              "label": "lines: Python, interface, Swift, site"
+            },
+            {
+              "value": "3",
+              "label": "ways to run it: Mac app, Claude app, Terminal"
+            }
+          ]
+        }
+      ],
+      "secondary": false,
+      "visible": true,
+      "source": "internal",
+      "featured": false,
+      "behanceUrl": "",
+      "tools": [],
+      "cover": null,
+      "firstImage": null,
+      "blocks": [],
+      "stats": [],
+      "hoverImages": [
+        "assets/systems/analise/app-visao.webp"
+      ]
     }
   ],
   "montage": [

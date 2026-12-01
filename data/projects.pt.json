@@ -723,6 +723,366 @@
           }
         }
       }
+    },
+    "radar-de-vagas": {
+      "meta": "Código aberto · Agente de IA · App de Mac · Design de produto",
+      "eyebrow": "Solução 01 · Desenhado e construído com o Claude Code · 2026",
+      "summary": "Uma rotina de busca de emprego que roda no seu computador: varre vagas, dá nota a cada uma contra a sua experiência real e prepara a candidatura, e para em toda decisão para você decidir. Código aberto, com app para Mac.",
+      "subprojects": {
+        "radar-1": {
+          "title": "O problema",
+          "stats": [
+            {
+              "value": "235",
+              "label": "vagas com nota em uso real"
+            },
+            {
+              "value": "0–100",
+              "label": "nota de fit, sempre com o porquê"
+            },
+            {
+              "value": "1",
+              "label": "CV sob medida por vaga, uma página"
+            }
+          ],
+          "blocks": {
+            "b7e39034c9919": {
+              "text": "Aplicar é fácil. Aplicar bem é raro. Procurando o meu próximo trabalho, percebi que quase todo o meu tempo ia para a parte braçal (achar vagas, ler, reescrever o CV) e sobrava pouco para decidir. Então construí uma rotina que faz o trabalho pesado e deixa a escolha comigo."
+            },
+            "b55df72d61bb7": {
+              "alt": "O radar varre, dá nota a cada vaga e para: ele acha, você decide"
+            },
+            "b2311e1571645": {
+              "alt": "Abertura do Radar de Vagas"
+            }
+          }
+        },
+        "radar-2": {
+          "title": "Como funciona",
+          "stats": [
+            {
+              "value": "7",
+              "label": "skills do Claude Code, uma por etapa"
+            },
+            {
+              "value": "5",
+              "label": "critérios com peso em cada nota"
+            },
+            {
+              "value": "2",
+              "label": "vagas trabalhadas a fundo por dia"
+            }
+          ],
+          "blocks": {
+            "ba4e6f59e0cfc": {
+              "text": "Quatro etapas, e em nenhuma ele decide por você. Varre vagas públicas sem cadastro, corta no código o que está fora do alvo e dá nota de 0 a 100 ao que sobra, com o porquê: domínio 25, senioridade 20, porta 20, escopo 20, modelo 15. Para as melhores, confere se a vaga segue aberta, pesquisa a empresa, traz salário com fonte e escreve um CV de uma página para a vaga."
+            },
+            "b8485c877f324": {
+              "alt": "Varre, dá nota, pesquisa, escreve o CV, mostra quem contatar, acompanha o processo"
+            },
+            "ba59d02297f03": {
+              "alt": "Quatro etapas, e em nenhuma ele decide por você"
+            },
+            "bc535edc0933b": {
+              "alt": "Nota de fit de 0 a 100, com o porquê"
+            }
+          }
+        },
+        "radar-3": {
+          "title": "IA com gente no controle",
+          "stats": [
+            {
+              "value": "0",
+              "label": "ações sem o seu ok"
+            },
+            {
+              "value": "2",
+              "label": "IAs em que roda: Claude Code e Codex"
+            },
+            {
+              "value": "Local",
+              "label": "seus dados ficam no seu computador"
+            }
+          ],
+          "blocks": {
+            "b86e874e3fc4f": {
+              "text": "Roda com a IA que você já assina, Claude Code ou Codex, com ferramentas limitadas a ler, escrever, pesquisar na web e os próprios comandos. Nada público acontece sozinho: toda candidatura espera a sua aprovação num painel local e um ok final, e senha, captcha e documento ficam sempre com você. Campo vazio na configuração quer dizer perguntar, nunca chutar."
+            },
+            "b7d498eb77af9": {
+              "alt": "Com a IA que você já assina: Claude Code ou Codex"
+            },
+            "bacfebe51cd9d": {
+              "alt": "Nada sai sem o seu ok"
+            }
+          }
+        },
+        "radar-4": {
+          "title": "Testado, aberto e em uso",
+          "stats": [
+            {
+              "value": "111/111",
+              "label": "testes automáticos passando"
+            },
+            {
+              "value": "macOS 12+",
+              "label": "Apple Silicon e Intel"
+            },
+            {
+              "value": "MIT",
+              "label": "licença de código aberto"
+            }
+          ],
+          "blocks": {
+            "b2f68f2e1af19": {
+              "text": "111 testes automáticos, todos passando (30/11/2026). Código MIT no GitHub (github.com/marcoscarvalho-84/radar-de-vagas), app para macOS 12 ou mais novo, Apple Silicon e Intel, e um site para baixar (radar-de-vagas-mac.vercel.app). Um teste de ponta a ponta feito por outra pessoa virou 9 mudanças, e a acessibilidade vem de fábrica: Atkinson Hyperlegible, alerta vermelho escrito em vez de fundo colorido, gráficos com versão em tabela."
+            },
+            "b1ba0dc63430b": {
+              "alt": "Um app de Mac: sem Terminal, sem navegador, sem cadastro"
+            },
+            "b7216a39767a5": {
+              "alt": "O que é o Radar de Vagas"
+            }
+          }
+        }
+      }
+    },
+    "decomposer": {
+      "meta": "No ar · IA · Web Audio · WebGL · Design de produto",
+      "eyebrow": "Solução 02 · Desenhado e construído com IA · 2026",
+      "summary": "Cole uma música e ela se desmonta em camadas: o estilo, as camadas mínimas, o arranjo e como refazer o som só com o que vem no Ableton Live. No ar e de uso livre em decomposer-lake.vercel.app.",
+      "subprojects": {
+        "decomp-1": {
+          "title": "A ideia",
+          "stats": [
+            {
+              "value": "4–7",
+              "label": "camadas mínimas por música"
+            },
+            {
+              "value": "36",
+              "label": "músicas na biblioteca compartilhada"
+            },
+            {
+              "value": "33",
+              "label": "artistas até agora"
+            }
+          ],
+          "blocks": {
+            "be32fc5d6b196": {
+              "text": "Quem está aprendendo música eletrônica aprende desmontando faixas, e isso pede um ouvido que a pessoa ainda não tem. O Decomposer lê a música e devolve as partes: estilo, tempo e tom, de 4 a 7 camadas mínimas do grave ao agudo, cada uma na sua faixa de frequência com um padrão de 16 passos, o arranjo típico e o caminho para refazer cada camada no Ableton Live 12 só com instrumentos e efeitos nativos."
+            },
+            "b0ff9eb616920": {
+              "alt": "Cole uma música. A gente desmonta em camadas."
+            },
+            "bab4330f0fd6e": {
+              "alt": "A música identificada pelo link: tempo, tom, código Camelot e energia"
+            }
+          }
+        },
+        "decomp-2": {
+          "title": "Como funciona",
+          "stats": [
+            {
+              "value": "213",
+              "label": "camadas mapeadas na biblioteca"
+            },
+            {
+              "value": "8",
+              "label": "endpoints na API"
+            },
+            {
+              "value": ".als",
+              "label": "projeto do Live gerado no navegador"
+            }
+          ],
+          "blocks": {
+            "ba20ec7eb45b6": {
+              "text": "Cole um link do YouTube, Spotify, SoundCloud ou Bandcamp. O Gemini pesquisa a faixa com a busca do Google e devolve uma análise estruturada; as fontes na tela são as que a busca de fato trouxe, e sem elas a análise fica marcada como estimada. Tudo o que vem depois roda no navegador, sem IA: um esboço das camadas sintetizado com Web Audio, um projeto do Live pronto para abrir (.als), o player e a foto do artista."
+            },
+            "b6d3d13889213": {
+              "alt": "Uma música, tela a tela: categoria, camadas, arranjo"
+            },
+            "b75914b41496c": {
+              "alt": "As camadas mínimas, cada uma num padrão de 16 passos dentro da sua faixa de frequência"
+            },
+            "bd9a4b367268d": {
+              "alt": "O arranjo típico, parte por parte"
+            }
+          }
+        },
+        "decomp-3": {
+          "title": "IA para aprender, não para fazer música",
+          "stats": [
+            {
+              "value": "8",
+              "label": "polos no espectro musical"
+            },
+            {
+              "value": "11",
+              "label": "telas de fundamentos"
+            },
+            {
+              "value": "PT/EN",
+              "label": "a interface inteira, análises incluídas"
+            }
+          ],
+          "blocks": {
+            "b13384c8106a9": {
+              "text": "Não é música de IA: é IA para aprender os fundamentos e as técnicas da música eletrônica. O esboço avisa que não é a faixa separada, nada toca sozinho ao abrir o site, e cada música cai num espectro musical compartilhado, um octógono com oito polos posicionado por regra a partir dos atributos dela. A seção de fundamentos conta a história, do Teremim até hoje, em 11 telas."
+            },
+            "bd3e75aa8ef4d": {
+              "alt": "A biblioteca: cada música num espectro musical de oito polos"
+            },
+            "bedab0586a691": {
+              "alt": "Fundamentos: como nasceu a música eletrônica"
+            },
+            "b07c6aec2907c": {
+              "alt": "Cada música analisada num octógono de oito polos musicais"
+            }
+          }
+        },
+        "decomp-4": {
+          "title": "No ar, com teto de custo",
+          "stats": [
+            {
+              "value": "22",
+              "label": "commits em três dias"
+            },
+            {
+              "value": "60",
+              "label": "análises novas por mês, com teto"
+            },
+            {
+              "value": "~10,8 mil",
+              "label": "linhas, sem framework"
+            }
+          ],
+          "blocks": {
+            "ba0346621b9f8": {
+              "text": "No ar na Vercel desde 25/11/2026, construído em 22 commits em três dias: cerca de 10,8 mil linhas de Python puro, JavaScript, WebGL2, Web Audio e three.js, sem framework. As análises novas têm teto de 60 por mês; música que já está na biblioteca não conta, e a mesma música vinda de outro link reaproveita a análise."
+            },
+            "bb1c2b570c0dc": {
+              "alt": "A página de uma música: Witchcraft, do Pendulum"
+            },
+            "b640c9f4aa351": {
+              "alt": "Abertura do Decomposer"
+            }
+          }
+        }
+      }
+    },
+    "analise-de-espaco": {
+      "meta": "Código aberto · App de Mac · Python · Swift · Design de produto",
+      "eyebrow": "Solução 03 · Desenhado e construído com o Claude Code · 2026",
+      "summary": "Um app de Mac que encontra o que ocupa espaço sem uso, confere o Dropbox e limpa só o que você aprovar, item a item. Na primeira rodada, o meu Mac foi de 4 GB para 85 GB livres em 24 minutos.",
+      "subprojects": {
+        "analise-1": {
+          "title": "O problema",
+          "stats": [
+            {
+              "value": "4 → 85 GB",
+              "label": "livres na primeira rodada"
+            },
+            {
+              "value": "24 min",
+              "label": "da análise ao Mac limpo"
+            },
+            {
+              "value": "11.693",
+              "label": "arquivos a menos no Dropbox, 26 GB de cota"
+            }
+          ],
+          "blocks": {
+            "bbcb1328b0f38": {
+              "text": "Apagar é fácil. Apagar bem é raro. O meu Mac chegou a 4 GB livres, e o difícil não era apagar: era saber o que podia ir embora sem quebrar nada. Então construí uma ferramenta que olha tudo o que ocupa espaço e mostra o que não serve mais, o tamanho, o risco e o porquê de cada item, e deixa a decisão com você."
+            },
+            "bed40c55667eb": {
+              "alt": "Visão geral: 4,1 GB livres, e 53,8 GB que podem sair agora sem risco"
+            },
+            "b60474af0cbb4": {
+              "alt": "Depois da limpeza: 85 GB livres"
+            },
+            "b273c7592a04b": {
+              "alt": "Dropbox: 11.634 cópias em conflito e quanto ocupa cada pasta"
+            }
+          }
+        },
+        "analise-2": {
+          "title": "Como funciona",
+          "stats": [
+            {
+              "value": "7",
+              "label": "tipos de entulho que ela procura"
+            },
+            {
+              "value": "4",
+              "label": "selos de risco em cada item"
+            },
+            {
+              "value": "22",
+              "label": "pastas essenciais que ela se recusa a tocar"
+            }
+          ],
+          "blocks": {
+            "b74d244f74f57": {
+              "text": "Quatro etapas, e em nenhuma ela decide por você. Lê o disco com as ferramentas do próprio macOS, sem tocar em nada. Cada item ganha um ID, um grupo, um de 4 selos (Seguro, Revisar, Sua decisão, Informativo) e um porquê. A limpeza só simula até você confirmar; recusa 22 pastas essenciais, nunca segue atalhos, pula o que tem o app aberto e anota cada passo. Aprovar leva dois cliques: o primeiro mostra exatamente o que sai, o segundo confirma."
+            },
+            "bd883afbd3d1c": {
+              "alt": "Cada grupo num lugar só: sistema, caches, apps, Dropbox, histórico"
+            },
+            "bfaaeaea7e83a": {
+              "alt": "Um item aberto: o porquê, os detalhes e o botão que apaga"
+            }
+          }
+        },
+        "analise-3": {
+          "title": "Um app de Mac para qualquer pessoa",
+          "stats": [
+            {
+              "value": "21 MB",
+              "label": "um download só"
+            },
+            {
+              "value": "2",
+              "label": "comandos que o app pode rodar"
+            },
+            {
+              "value": "macOS 12+",
+              "label": "Apple Silicon e Intel"
+            }
+          ],
+          "blocks": {
+            "b7c0d5262f645": {
+              "text": "Baixe o .dmg, arraste para Aplicativos e abra: sem Claude, Python nem Terminal. O app nativo é Swift com uma janela web e o próprio Python dentro, sem acesso à rede, e a ponte só aceita dois comandos, analisar e limpar. O espaço livre fica na barra de menus e ele avisa acima de 90% cheio. Desenhado e construído com o Claude Code, sobre o design system do Radar de Vagas: amarelo só para ação, vermelho só como alerta escrito."
+            },
+            "b51e98f1e7434": {
+              "alt": "Histórico: o espaço livre depois de cada rodada e tudo o que já foi feito"
+            }
+          }
+        },
+        "analise-4": {
+          "title": "Aberto e rodando",
+          "stats": [
+            {
+              "value": "0",
+              "label": "dado enviado para fora"
+            },
+            {
+              "value": "~5,8 mil",
+              "label": "linhas: Python, interface, Swift, site"
+            },
+            {
+              "value": "3",
+              "label": "jeitos de rodar: app de Mac, app do Claude, Terminal"
+            }
+          ],
+          "blocks": {
+            "b2033b510d838": {
+              "text": "O motor é código aberto no GitHub (github.com/marcoscarvalho-84/analise-de-espaco), o site de download está no ar desde 25/11/2026 (analise-de-espaco.vercel.app), e existe também uma versão que roda dentro do app do Claude. Tudo roda no seu Mac e nada é enviado para lugar nenhum. Cerca de 5,8 mil linhas escritas para ele: Python, interface, Swift e o site."
+            }
+          }
+        }
+      }
     }
   }
 }

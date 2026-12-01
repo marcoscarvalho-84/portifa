@@ -112,7 +112,7 @@
   var T = {
     'Video case': 'Vídeo case', 'Read more': 'Ler mais', 'Read less': 'Ler menos',
     'All projects': 'Todos os projetos', 'View on Behance ↗': 'Ver no Behance ↗',
-    'Watch on YouTube ↗': 'Ver no YouTube ↗', 'Product': 'Produto', 'Craft': 'Craft',
+    'Watch on YouTube ↗': 'Ver no YouTube ↗', 'Product': 'Produto', 'Craft': 'Craft', 'Solutions': 'Soluções', 'solutions': 'soluções',
     'Work': 'Trabalho', 'product work': 'trabalho de produto', 'craft': 'craft',
     'Back to': 'Voltar para', 'Previous': 'Anterior', 'Next': 'Próximo'
   };
