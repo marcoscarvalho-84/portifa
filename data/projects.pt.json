@@ -576,7 +576,7 @@
               "label": "plataformas comparadas antes"
             },
             {
-              "value": "R$300–900 mil",
+              "value": "R$300–900k",
               "label": "para desenvolver no mercado"
             }
           ],
@@ -726,7 +726,7 @@
     },
     "radar-de-vagas": {
       "meta": "Código aberto · Agente de IA · App de Mac · Design de produto",
-      "eyebrow": "Solução 01 · Desenhado e construído com o Claude Code · 2026",
+      "eyebrow": "Solução 02 · Desenhado e construído com o Claude Code · 2026",
       "summary": "Uma rotina de busca de emprego que roda no seu computador: varre vagas, dá nota a cada uma contra a sua experiência real e prepara a candidatura, e para em toda decisão para você decidir. Código aberto, com app para Mac.",
       "subprojects": {
         "radar-1": {
@@ -848,7 +848,7 @@
     },
     "decomposer": {
       "meta": "No ar · IA · Web Audio · WebGL · Design de produto",
-      "eyebrow": "Solução 02 · Desenhado e construído com IA · 2026",
+      "eyebrow": "Solução 03 · Desenhado e construído com IA · 2026",
       "summary": "Cole uma música e ela se desmonta em camadas: o estilo, as camadas mínimas, o arranjo e como refazer o som só com o que vem no Ableton Live. No ar e de uso livre em decomposer-lake.vercel.app.",
       "subprojects": {
         "decomp-1": {
@@ -973,7 +973,7 @@
     },
     "analise-de-espaco": {
       "meta": "Código aberto · App de Mac · Python · Swift · Design de produto",
-      "eyebrow": "Solução 03 · Desenhado e construído com o Claude Code · 2026",
+      "eyebrow": "Solução 01 · Desenhado e construído com o Claude Code · 2026",
       "summary": "Um app de Mac que encontra o que ocupa espaço sem uso, confere o Dropbox e limpa só o que você aprovar, item a item. Na primeira rodada, o meu Mac foi de 4 GB para 85 GB livres em 24 minutos.",
       "subprojects": {
         "analise-1": {

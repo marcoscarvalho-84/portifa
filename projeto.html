@@ -143,7 +143,7 @@ img{max-width:100%;display:block}
 .chstats + .chblocks{margin-top:8vh}
 .chstat{flex:1 1 0;min-width:150px;padding:30px 26px 6px 0}
 .chstat:not(:first-child){border-left:1px solid var(--line);padding-left:26px}
-.chstat .v{font-weight:700;font-size:clamp(38px,5vw,72px);line-height:.9;letter-spacing:-.02em}
+.chstat .v{font-weight:700;font-size:clamp(30px,3.4vw,50px);line-height:.9;letter-spacing:-.02em}
 .chstat .l{font-size:clamp(13px,1.15vw,15px);color:var(--muted);margin-top:14px;line-height:1.35;max-width:26ch}
 @media (max-width:600px){
   .chstat{flex:1 1 100%;padding:22px 0 6px}
@@ -527,7 +527,7 @@ function setupFilm(root){
       const sol = project.division === 'solutions';
       const craft = !sol && !!project.secondary;
       back.href = sol ? 'solutions.html' : craft ? 'craft.html' : 'product.html';
-      back.querySelector('span').textContent = (window.__t||(x=>x))(sol ? 'Solutions' : craft ? 'Craft' : 'Product');
+      back.querySelector('span').textContent = (window.__t||(x=>x))(sol ? 'AI Solutions' : craft ? 'Craft' : 'Product');
     }
     render(project);
   }
@@ -814,7 +814,7 @@ function render(p){
   const foot = document.createElement('footer');
   foot.className = 'foot';
   const backHref = p.division === 'solutions' ? 'solutions.html' : p.secondary ? 'craft.html' : 'product.html';
-  const backName = p.division === 'solutions' ? 'solutions' : p.secondary ? 'craft' : 'product work';
+  const backName = p.division === 'solutions' ? 'AI Solutions' : p.secondary ? 'craft' : 'product work';
   foot.innerHTML = `<div class="wrap">
     <a class="home" href="${backHref}" data-back>${(window.__t||(x=>x))('Back to')} ${(window.__t||(x=>x))(backName)} <span class="arrow">→</span></a>
     <div class="meta">Marcos Carvalho — Product Design Lead · AI native</div>

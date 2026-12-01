@@ -42,6 +42,20 @@
   max-width:52ch;line-height:1.6;
 }
 
+/* where a solution lives: plain words and the arrow, like "See full case" */
+.reel-links{margin-top:8px;display:flex;flex-wrap:wrap;column-gap:28px}
+.reel-links a{
+  display:inline-flex;align-items:center;gap:.5em;min-height:44px;
+  font-size:12px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--fg);
+  text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.55em;
+  text-decoration-color:color-mix(in srgb, var(--fg) 32%, transparent);
+  transition:text-decoration-color .3s ease;
+}
+.reel-links a:hover{text-decoration-color:var(--fg)}
+.reel-links .arrow{display:inline-block;transition:transform .45s cubic-bezier(.16,.84,.36,1)}
+.reel-links a:hover .arrow{transform:translate(.16em,-.16em)}
+.reel-links a:focus-visible{outline:2px solid var(--fg);outline-offset:4px}
+
 /* ---- the row ---- */
 .reel-track{
   display:flex;gap:var(--rc-gap);

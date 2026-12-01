@@ -143,7 +143,7 @@ html:not(.fonts-ready) button{cursor:auto}
    The hairline under a link is the same gesture the labels and the proofs
    use, so navigation reads as part of the system rather than bolted on. */
 .nav .navlinks{display:flex;align-items:center;gap:clamp(15px,2.3vw,32px)}
-.nav .navlinks a{position:relative;padding-bottom:4px}
+.nav .navlinks a{position:relative;padding-bottom:4px;white-space:nowrap}
 .nav .navlinks a::after{
   content:"";position:absolute;left:0;right:0;bottom:0;height:1px;
   background:currentColor;transform:scaleX(0);transform-origin:left;
@@ -164,8 +164,12 @@ html:not(.fonts-ready) button{cursor:auto}
   .nav{padding-left:max(18px, env(safe-area-inset-left));padding-right:max(18px, env(safe-area-inset-right))}
   .nav .navlinks{gap:10px;font-size:10.5px;letter-spacing:.03em}
 }
-@media (max-width:340px){
-  .nav .navlinks{gap:8px;font-size:10px;letter-spacing:.01em}
+/* "AI Solutions" (01/12/2026) is longer than the old label: below 360px the
+   bar takes a little more room from its margins so every link stays on one line */
+@media (max-width:360px){
+  body .nav{padding-left:max(16px, env(safe-area-inset-left));padding-right:max(16px, env(safe-area-inset-right))}
+  .nav .navlinks{gap:7px;font-size:9.5px;letter-spacing:0}
+  .v3 .lang-pick a{padding:2px 3px}
 }
 
 /* ---- nav wordmark reveal (home only) ----

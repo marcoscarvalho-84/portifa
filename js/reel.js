@@ -22,6 +22,19 @@ const L = PT
   ? { full: 'Ver case completo', drag: 'Arraste', prev: 'Anterior', next: 'Próximo', video: 'Vídeo case', soundOn: 'Ligar o som', soundOff: 'Desligar o som' }
   : { full: 'See full case', drag: 'Drag', prev: 'Previous', next: 'Next', video: 'Video case', soundOn: 'Sound on', soundOff: 'Sound off' };
 
+/* where a solution lives, shown right under its line (projects.json "links") */
+const LINK = PT
+  ? { download: () => 'Baixar o app', github: () => 'Código no GitHub', open: (t) => `Abrir o ${t}` }
+  : { download: () => 'Download the app', github: () => 'Code on GitHub', open: (t) => `Open ${t}` };
+function linksHTML(p) {
+  const list = (Array.isArray(p.links) ? p.links : [])
+    .filter(l => l && LINK[l.kind] && /^https:\/\//.test(l.url || ''));
+  if (!list.length) return '';
+  return `<p class="reel-links">` + list.map(l =>
+    `<a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(LINK[l.kind](p.title))}`
+    + ` <span class="arrow" aria-hidden="true">↗</span></a>`).join('') + `</p>`;
+}
+
 const esc = (s) => String(s ?? '').replace(/[&<>"]/g,
   c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const pad2 = (n) => String(n).padStart(2, '0');
@@ -109,6 +122,7 @@ function reelHTML(p, n, reels) {
     + `<div class="reel-copy rv">`
     + (p.summary ? `<p class="reel-sum">${esc(p.summary)}</p>` : '')
     + (p.meta ? `<p class="reel-meta">${esc(p.meta)}</p>` : '')
+    + linksHTML(p)
     + `</div></div></header>`
     + `<div class="reel-track" tabindex="0" role="region" aria-label="${esc(p.title)}">`
     + cards + cta + `</div>`

@@ -3448,8 +3448,18 @@
       "title": "Análise de Espaço",
       "division": "solutions",
       "meta": "Open source · Mac app · Python · Swift · Product design",
-      "eyebrow": "Solution 03 · Designed and built with Claude Code · 2026",
+      "eyebrow": "Solution 01 · Designed and built with Claude Code · 2026",
       "summary": "A Mac app that finds what takes space without use, checks Dropbox and cleans only what you approve, item by item. On its first run, my Mac went from 4 GB to 85 GB free in 24 minutes.",
+      "links": [
+        {
+          "kind": "download",
+          "url": "https://analise-de-espaco.vercel.app"
+        },
+        {
+          "kind": "github",
+          "url": "https://github.com/marcoscarvalho-84/analise-de-espaco"
+        }
+      ],
       "subprojects": [
         {
           "id": "analise-1",
@@ -3648,8 +3658,18 @@
       "title": "Radar de Vagas",
       "division": "solutions",
       "meta": "Open source · AI agent · Mac app · Product design",
-      "eyebrow": "Solution 01 · Designed and built with Claude Code · 2026",
+      "eyebrow": "Solution 02 · Designed and built with Claude Code · 2026",
       "summary": "A job-search routine that runs on your own computer: it scans openings, scores each one against your real experience and prepares the application, and stops for you at every decision. Open source, with a Mac app.",
+      "links": [
+        {
+          "kind": "download",
+          "url": "https://radar-de-vagas-mac.vercel.app"
+        },
+        {
+          "kind": "github",
+          "url": "https://github.com/marcoscarvalho-84/radar-de-vagas"
+        }
+      ],
       "subprojects": [
         {
           "id": "radar-1",
@@ -3875,8 +3895,14 @@
       "title": "Decomposer",
       "division": "solutions",
       "meta": "Live · AI · Web Audio · WebGL · Product design",
-      "eyebrow": "Solution 02 · Designed and built with AI · 2026",
+      "eyebrow": "Solution 03 · Designed and built with AI · 2026",
       "summary": "Paste a song and it comes apart in layers: the style, the minimal layers, the arrangement and how to rebuild the sound with only what ships in Ableton Live. Live and free to use at decomposer-lake.vercel.app.",
+      "links": [
+        {
+          "kind": "open",
+          "url": "https://decomposer-lake.vercel.app"
+        }
+      ],
       "subprojects": [
         {
           "id": "decomp-1",
