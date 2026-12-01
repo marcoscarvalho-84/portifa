@@ -168,11 +168,15 @@
    },
    {
     "src": "assets/work/209221077/04.webp",
-    "r": 0.667
+    "r": 0.667,
+    "fit": "cover",
+    "pos": "50% 48%"
    },
    {
     "src": "assets/work/209221077/05.webp",
-    "r": 0.667
+    "r": 0.667,
+    "fit": "cover",
+    "pos": "50% 78%"
    }
   ],
   "250632349": [
@@ -185,11 +189,11 @@
     "r": 1.777
    },
    {
-    "src": "assets/work/250632349/03.webp",
+    "src": "assets/work/250632349/04.webp",
     "r": 1.777
    },
    {
-    "src": "assets/work/250632349/04.webp",
+    "src": "assets/work/250632349/03.webp",
     "r": 1.777
    },
    {

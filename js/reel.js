@@ -52,14 +52,18 @@ const fitOf = (r) => (r >= 1.55 && r <= 2.05) ? 'cover' : (r < 0.45 ? 'window' :
 /* ---------- markup ---------- */
 function mediaHTML(it) {
   const alt = '';
+  /* a picture can say where to hold the crop ("pos", e.g. "50% 48%") */
+  const pos = it.pos && /^[\d.]+% [\d.]+%$/.test(it.pos) ? ` style="object-position:${it.pos}"` : '';
   if (it.video) {
     return `<video muted loop playsinline preload="none" data-src="${esc(it.video)}"`
-      + `${it.poster ? ` poster="${esc(it.poster)}"` : ''} aria-hidden="true"></video>`;
+      + `${it.poster ? ` poster="${esc(it.poster)}"` : ''}${pos} aria-hidden="true"></video>`;
   }
-  return `<img src="${esc(it.src)}" alt="${alt}" loading="lazy" decoding="async" draggable="false">`;
+  return `<img src="${esc(it.src)}" alt="${alt}" loading="lazy" decoding="async" draggable="false"${pos}>`;
 }
 function cardHTML(it, i) {
-  const fit = fitOf(it.r || 1.6);
+  /* data/reels.json can force how a picture sits ("fit": cover | frame | window),
+     e.g. a portrait photo that should fill the frame on the people in it */
+  const fit = ['cover', 'frame', 'window'].includes(it.fit) ? it.fit : fitOf(it.r || 1.6);
   /* a long page scrolls through its window at a pace set by its length */
   const pan = fit === 'window' ? ` style="--i:${i};--pan:${Math.min(16, Math.max(5, 1.6 / (it.r || .3))).toFixed(1)}s"` : ` style="--i:${i}"`;
   const inner = fit === 'window'
