@@ -45,10 +45,6 @@ function picksOf(p, reels) {
     .filter(x => x.video || (x.r >= 0.5 && x.r <= 2.6))
     .slice(0, 5);
 }
-/* the frame is 16:9: close enough to fill it, a long page gets the window,
-   everything else is shown whole on a tone */
-const fitOf = (r) => (r >= 1.55 && r <= 2.05) ? 'cover' : (r < 0.45 ? 'window' : 'frame');
-
 /* ---------- markup ---------- */
 function mediaHTML(it) {
   const alt = '';
@@ -61,9 +57,20 @@ function mediaHTML(it) {
   return `<img src="${esc(it.src)}" alt="${alt}" loading="lazy" decoding="async" draggable="false"${pos}>`;
 }
 function cardHTML(it, i) {
-  /* data/reels.json can force how a picture sits ("fit": cover | frame | window),
-     e.g. a portrait photo that should fill the frame on the people in it */
-  const fit = ['cover', 'frame', 'window'].includes(it.fit) ? it.fit : fitOf(it.r || 1.6);
+  /* every picture fills its frame, always (his rule, 30/11/2026: "preencher
+     fill, sempre"). data/reels.json can still force another fit or say where
+     to hold the crop ("pos"). A portrait is held a little above the middle,
+     where the people are; a long page fills too and pans from top to bottom
+     while it is in view, so the whole page still passes through the frame. */
+  const r = it.r || 1.6;
+  const fit = ['cover', 'frame', 'window'].includes(it.fit) ? it.fit : 'cover';
+  if (fit === 'cover') {
+    if (!it.pos && r < 0.6) {
+      const secs = Math.min(18, Math.max(6, 2.2 / r)).toFixed(1);
+      return `<figure class="rc rc-cover rc-pan" style="--i:${i};--pan:${secs}s"><span class="rc-in">${mediaHTML(it)}</span></figure>`;
+    }
+    if (!it.pos && r < 1.2) it = Object.assign({}, it, { pos: '50% 38%' });
+  }
   /* a long page scrolls through its window at a pace set by its length */
   const pan = fit === 'window' ? ` style="--i:${i};--pan:${Math.min(16, Math.max(5, 1.6 / (it.r || .3))).toFixed(1)}s"` : ` style="--i:${i}"`;
   const inner = fit === 'window'
@@ -235,7 +242,7 @@ function wire(reel) {
   track.querySelectorAll('.rc-film').forEach(wireFilm);
 
   /* a long page scrolls down inside its window once the frame is in view */
-  const wins = [...track.querySelectorAll('.rc-window')];
+  const wins = [...track.querySelectorAll('.rc-window, .rc-pan')];
   if (wins.length && !reduce && 'IntersectionObserver' in window) {
     const io = new IntersectionObserver(entries => entries.forEach(en => {
       en.target.classList.toggle('is-panning', en.intersectionRatio > 0.6);

@@ -71,7 +71,16 @@
   transform:scale(var(--zs, 1));transform-origin:50% 50%;will-change:transform;
 }
 
-/* frame: the whole picture on a tone, with air around it */
+/* long page in fill: held at the top, then it pans down to the bottom while
+   the frame is in view (is-panning, set in reel.js) */
+.rc-cover.rc-pan .rc-in img,.rc-cover.rc-pan .rc-in video{
+  object-position:50% 0%;
+  transition:object-position var(--pan, 10s) cubic-bezier(.45,0,.55,1), transform .9s var(--ease);
+}
+.rc-cover.rc-pan.is-panning .rc-in img,.rc-cover.rc-pan.is-panning .rc-in video{object-position:50% 100%}
+
+/* frame: the whole picture on a tone, with air around it (only when
+   data/reels.json asks for it; the default is fill) */
 .rc-frame .rc-in{display:grid;place-items:center;padding:clamp(16px, 4.2%, 52px)}
 .rc-frame .rc-in img,.rc-frame .rc-in video{
   max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain;
