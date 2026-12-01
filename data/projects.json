@@ -3444,6 +3444,206 @@
       "subprojects": []
     },
     {
+      "id": "analise-de-espaco",
+      "title": "Análise de Espaço",
+      "division": "solutions",
+      "meta": "Open source · Mac app · Python · Swift · Product design",
+      "eyebrow": "Solution 03 · Designed and built with Claude Code · 2026",
+      "summary": "A Mac app that finds what takes space without use, checks Dropbox and cleans only what you approve, item by item. On its first run, my Mac went from 4 GB to 85 GB free in 24 minutes.",
+      "subprojects": [
+        {
+          "id": "analise-1",
+          "title": "The problem",
+          "meta": "",
+          "hoverImages": [],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "Deleting is easy. Deleting well is rare. My Mac was down to 4 GB free, and the hard part was not deleting: it was knowing what could go without breaking anything. So I built a tool that looks at everything taking space and shows what no longer serves you, its size, its risk and why, and leaves the decision to you.",
+              "id": "bbcb1328b0f38"
+            },
+            {
+              "id": "bed40c55667eb",
+              "type": "image",
+              "src": "assets/systems/analise/app-visao.webp",
+              "caption": "",
+              "alt": "Overview: 4.1 GB free, and 53.8 GB that can go now with no risk",
+              "w": 1600,
+              "h": 900,
+              "video": "assets/systems/analise/app-visao.mp4",
+              "poster": "assets/systems/analise/app-visao.webp",
+              "ratio": "1600/900"
+            },
+            {
+              "id": "b60474af0cbb4",
+              "type": "image",
+              "src": "assets/systems/analise/app-livre85.webp",
+              "caption": "",
+              "alt": "After cleaning: 85 GB free",
+              "w": 1600,
+              "h": 900,
+              "video": "assets/systems/analise/app-livre85.mp4",
+              "poster": "assets/systems/analise/app-livre85.webp",
+              "ratio": "1600/900"
+            },
+            {
+              "id": "b273c7592a04b",
+              "type": "image",
+              "src": "assets/systems/analise/app-dropbox.webp",
+              "caption": "",
+              "alt": "Dropbox: 11,634 conflicted copies and what each folder takes",
+              "w": 1600,
+              "h": 900
+            }
+          ],
+          "stats": [
+            {
+              "value": "4 → 85 GB",
+              "label": "free on the first run"
+            },
+            {
+              "value": "24 min",
+              "label": "from analysis to a clean Mac"
+            },
+            {
+              "value": "11,693",
+              "label": "Dropbox files cleared, 26 GB of quota"
+            }
+          ]
+        },
+        {
+          "id": "analise-2",
+          "title": "How it works",
+          "meta": "",
+          "hoverImages": [],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "Four stages, and none of them decides for you. It reads the disk with macOS’s own tools, touching nothing. Every item gets an ID, a group, one of 4 labels (Safe, Review, Your call, Info) and a reason. Cleaning only simulates until you confirm; it refuses 22 essential folders, never follows links, skips anything whose app is open and logs every move. Approving takes two clicks: the first shows exactly what goes, the second confirms.",
+              "id": "b74d244f74f57"
+            },
+            {
+              "id": "bd883afbd3d1c",
+              "type": "image",
+              "src": "assets/systems/analise/app-secoes.webp",
+              "caption": "",
+              "alt": "Every group in one place: system, caches, apps, Dropbox, history",
+              "w": 1600,
+              "h": 900,
+              "video": "assets/systems/analise/app-secoes.mp4",
+              "poster": "assets/systems/analise/app-secoes.webp",
+              "ratio": "1600/900"
+            },
+            {
+              "id": "bfaaeaea7e83a",
+              "type": "image",
+              "src": "assets/systems/analise/app-caches.webp",
+              "caption": "",
+              "alt": "An item opened: the reason, the details and the button that deletes it",
+              "w": 1600,
+              "h": 900,
+              "video": "assets/systems/analise/app-caches.mp4",
+              "poster": "assets/systems/analise/app-caches.webp",
+              "ratio": "1600/900"
+            }
+          ],
+          "stats": [
+            {
+              "value": "7",
+              "label": "kinds of clutter it looks for"
+            },
+            {
+              "value": "4",
+              "label": "risk labels on every item"
+            },
+            {
+              "value": "22",
+              "label": "essential folders it refuses to touch"
+            }
+          ]
+        },
+        {
+          "id": "analise-3",
+          "title": "A Mac app anyone can use",
+          "meta": "",
+          "hoverImages": [],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "Download the .dmg, drag it to Applications and open it: no Claude, Python or Terminal needed. The native app is Swift with a web view and its own Python inside, with no network access, and the bridge only accepts two commands, analyze and clean. Free space sits in the menu bar and it warns above 90% full. Designed and built with Claude Code, on the Radar de Vagas design system: yellow only for action, red only as a written alert.",
+              "id": "b7c0d5262f645"
+            },
+            {
+              "id": "b51e98f1e7434",
+              "type": "image",
+              "src": "assets/systems/analise/app-historico.webp",
+              "caption": "",
+              "alt": "History: free space after each run, and everything already done",
+              "w": 1600,
+              "h": 900,
+              "video": "assets/systems/analise/app-historico.mp4",
+              "poster": "assets/systems/analise/app-historico.webp",
+              "ratio": "1600/900"
+            }
+          ],
+          "stats": [
+            {
+              "value": "21 MB",
+              "label": "one download"
+            },
+            {
+              "value": "2",
+              "label": "commands the app can run"
+            },
+            {
+              "value": "macOS 12+",
+              "label": "Apple Silicon and Intel"
+            }
+          ]
+        },
+        {
+          "id": "analise-4",
+          "title": "Open and running",
+          "meta": "",
+          "hoverImages": [],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "The engine is open source on GitHub (github.com/marcoscarvalho-84/analise-de-espaco), the download site has been live since 25 Nov 2026 (analise-de-espaco.vercel.app), and there is also a version that runs inside the Claude app. Everything runs on your Mac and nothing is sent anywhere. About 5,800 lines written for it: Python, interface, Swift and the site.",
+              "id": "b2033b510d838"
+            }
+          ],
+          "stats": [
+            {
+              "value": "0",
+              "label": "data sent anywhere"
+            },
+            {
+              "value": "~5.8k",
+              "label": "lines: Python, interface, Swift, site"
+            },
+            {
+              "value": "3",
+              "label": "ways to run it: Mac app, Claude app, Terminal"
+            }
+          ]
+        }
+      ],
+      "secondary": false,
+      "visible": true,
+      "source": "internal",
+      "featured": false,
+      "behanceUrl": "",
+      "tools": [],
+      "cover": null,
+      "firstImage": null,
+      "blocks": [],
+      "stats": [],
+      "hoverImages": [
+        "assets/systems/analise/app-visao.webp"
+      ]
+    },
+    {
       "id": "radar-de-vagas",
       "title": "Radar de Vagas",
       "division": "solutions",
@@ -3904,206 +4104,6 @@
       "stats": [],
       "hoverImages": [
         "assets/systems/decomposer/hl-home.webp"
-      ]
-    },
-    {
-      "id": "analise-de-espaco",
-      "title": "Análise de Espaço",
-      "division": "solutions",
-      "meta": "Open source · Mac app · Python · Swift · Product design",
-      "eyebrow": "Solution 03 · Designed and built with Claude Code · 2026",
-      "summary": "A Mac app that finds what takes space without use, checks Dropbox and cleans only what you approve, item by item. On its first run, my Mac went from 4 GB to 85 GB free in 24 minutes.",
-      "subprojects": [
-        {
-          "id": "analise-1",
-          "title": "The problem",
-          "meta": "",
-          "hoverImages": [],
-          "blocks": [
-            {
-              "type": "text",
-              "text": "Deleting is easy. Deleting well is rare. My Mac was down to 4 GB free, and the hard part was not deleting: it was knowing what could go without breaking anything. So I built a tool that looks at everything taking space and shows what no longer serves you, its size, its risk and why, and leaves the decision to you.",
-              "id": "bbcb1328b0f38"
-            },
-            {
-              "id": "bed40c55667eb",
-              "type": "image",
-              "src": "assets/systems/analise/app-visao.webp",
-              "caption": "",
-              "alt": "Overview: 4.1 GB free, and 53.8 GB that can go now with no risk",
-              "w": 1600,
-              "h": 900,
-              "video": "assets/systems/analise/app-visao.mp4",
-              "poster": "assets/systems/analise/app-visao.webp",
-              "ratio": "1600/900"
-            },
-            {
-              "id": "b60474af0cbb4",
-              "type": "image",
-              "src": "assets/systems/analise/app-livre85.webp",
-              "caption": "",
-              "alt": "After cleaning: 85 GB free",
-              "w": 1600,
-              "h": 900,
-              "video": "assets/systems/analise/app-livre85.mp4",
-              "poster": "assets/systems/analise/app-livre85.webp",
-              "ratio": "1600/900"
-            },
-            {
-              "id": "b273c7592a04b",
-              "type": "image",
-              "src": "assets/systems/analise/app-dropbox.webp",
-              "caption": "",
-              "alt": "Dropbox: 11,634 conflicted copies and what each folder takes",
-              "w": 1600,
-              "h": 900
-            }
-          ],
-          "stats": [
-            {
-              "value": "4 → 85 GB",
-              "label": "free on the first run"
-            },
-            {
-              "value": "24 min",
-              "label": "from analysis to a clean Mac"
-            },
-            {
-              "value": "11,693",
-              "label": "Dropbox files cleared, 26 GB of quota"
-            }
-          ]
-        },
-        {
-          "id": "analise-2",
-          "title": "How it works",
-          "meta": "",
-          "hoverImages": [],
-          "blocks": [
-            {
-              "type": "text",
-              "text": "Four stages, and none of them decides for you. It reads the disk with macOS’s own tools, touching nothing. Every item gets an ID, a group, one of 4 labels (Safe, Review, Your call, Info) and a reason. Cleaning only simulates until you confirm; it refuses 22 essential folders, never follows links, skips anything whose app is open and logs every move. Approving takes two clicks: the first shows exactly what goes, the second confirms.",
-              "id": "b74d244f74f57"
-            },
-            {
-              "id": "bd883afbd3d1c",
-              "type": "image",
-              "src": "assets/systems/analise/app-secoes.webp",
-              "caption": "",
-              "alt": "Every group in one place: system, caches, apps, Dropbox, history",
-              "w": 1600,
-              "h": 900,
-              "video": "assets/systems/analise/app-secoes.mp4",
-              "poster": "assets/systems/analise/app-secoes.webp",
-              "ratio": "1600/900"
-            },
-            {
-              "id": "bfaaeaea7e83a",
-              "type": "image",
-              "src": "assets/systems/analise/app-caches.webp",
-              "caption": "",
-              "alt": "An item opened: the reason, the details and the button that deletes it",
-              "w": 1600,
-              "h": 900,
-              "video": "assets/systems/analise/app-caches.mp4",
-              "poster": "assets/systems/analise/app-caches.webp",
-              "ratio": "1600/900"
-            }
-          ],
-          "stats": [
-            {
-              "value": "7",
-              "label": "kinds of clutter it looks for"
-            },
-            {
-              "value": "4",
-              "label": "risk labels on every item"
-            },
-            {
-              "value": "22",
-              "label": "essential folders it refuses to touch"
-            }
-          ]
-        },
-        {
-          "id": "analise-3",
-          "title": "A Mac app anyone can use",
-          "meta": "",
-          "hoverImages": [],
-          "blocks": [
-            {
-              "type": "text",
-              "text": "Download the .dmg, drag it to Applications and open it: no Claude, Python or Terminal needed. The native app is Swift with a web view and its own Python inside, with no network access, and the bridge only accepts two commands, analyze and clean. Free space sits in the menu bar and it warns above 90% full. Designed and built with Claude Code, on the Radar de Vagas design system: yellow only for action, red only as a written alert.",
-              "id": "b7c0d5262f645"
-            },
-            {
-              "id": "b51e98f1e7434",
-              "type": "image",
-              "src": "assets/systems/analise/app-historico.webp",
-              "caption": "",
-              "alt": "History: free space after each run, and everything already done",
-              "w": 1600,
-              "h": 900,
-              "video": "assets/systems/analise/app-historico.mp4",
-              "poster": "assets/systems/analise/app-historico.webp",
-              "ratio": "1600/900"
-            }
-          ],
-          "stats": [
-            {
-              "value": "21 MB",
-              "label": "one download"
-            },
-            {
-              "value": "2",
-              "label": "commands the app can run"
-            },
-            {
-              "value": "macOS 12+",
-              "label": "Apple Silicon and Intel"
-            }
-          ]
-        },
-        {
-          "id": "analise-4",
-          "title": "Open and running",
-          "meta": "",
-          "hoverImages": [],
-          "blocks": [
-            {
-              "type": "text",
-              "text": "The engine is open source on GitHub (github.com/marcoscarvalho-84/analise-de-espaco), the download site has been live since 25 Nov 2026 (analise-de-espaco.vercel.app), and there is also a version that runs inside the Claude app. Everything runs on your Mac and nothing is sent anywhere. About 5,800 lines written for it: Python, interface, Swift and the site.",
-              "id": "b2033b510d838"
-            }
-          ],
-          "stats": [
-            {
-              "value": "0",
-              "label": "data sent anywhere"
-            },
-            {
-              "value": "~5.8k",
-              "label": "lines: Python, interface, Swift, site"
-            },
-            {
-              "value": "3",
-              "label": "ways to run it: Mac app, Claude app, Terminal"
-            }
-          ]
-        }
-      ],
-      "secondary": false,
-      "visible": true,
-      "source": "internal",
-      "featured": false,
-      "behanceUrl": "",
-      "tools": [],
-      "cover": null,
-      "firstImage": null,
-      "blocks": [],
-      "stats": [],
-      "hoverImages": [
-        "assets/systems/analise/app-visao.webp"
       ]
     }
   ],
