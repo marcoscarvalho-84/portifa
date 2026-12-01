@@ -3,16 +3,16 @@
  "cases": {
   "solvefy": [
    {
-    "src": "assets/cms/2dc4bffa9a990688.webp",
-    "r": 1.777
+    "src": "assets/work/solvefy/hl-pesquisa.webp",
+    "r": 1.778,
+    "video": "assets/work/solvefy/hl-pesquisa.mp4",
+    "poster": "assets/work/solvefy/hl-pesquisa.webp"
    },
    {
-    "src": "decks/solvefy/img/live-03.webp",
-    "r": 1.403
-   },
-   {
-    "src": "decks/solvefy/img/product-hub.webp",
-    "r": 0.933
+    "src": "assets/work/solvefy/hl-marca.webp",
+    "r": 1.778,
+    "video": "assets/work/solvefy/hl-marca.mp4",
+    "poster": "assets/work/solvefy/hl-marca.webp"
    },
    {
     "src": "assets/work/solvefy/ds-loop.webp",
@@ -21,8 +21,10 @@
     "poster": "assets/work/solvefy/ds-loop.webp"
    },
    {
-    "src": "decks/solvefy/img/timeline.webp",
-    "r": 2.326
+    "src": "assets/work/solvefy/hl-resultados.webp",
+    "r": 1.778,
+    "video": "assets/work/solvefy/hl-resultados.mp4",
+    "poster": "assets/work/solvefy/hl-resultados.webp"
    }
   ],
   "remessa": [
@@ -55,24 +57,28 @@
   ],
   "136071709": [
    {
-    "src": "assets/deck/nissan/01.webp",
-    "r": 1.778
+    "src": "assets/work/136071709/hl-dados.webp",
+    "r": 1.778,
+    "video": "assets/work/136071709/hl-dados.mp4",
+    "poster": "assets/work/136071709/hl-dados.webp"
    },
    {
-    "src": "assets/deck/nissan/02.webp",
-    "r": 1.778
+    "src": "assets/work/136071709/hl-card.webp",
+    "r": 1.778,
+    "video": "assets/work/136071709/hl-card.mp4",
+    "poster": "assets/work/136071709/hl-card.webp"
    },
    {
-    "src": "assets/deck/nissan/06.webp",
-    "r": 1.778
+    "src": "assets/work/136071709/hl-busca.webp",
+    "r": 1.778,
+    "video": "assets/work/136071709/hl-busca.mp4",
+    "poster": "assets/work/136071709/hl-busca.webp"
    },
    {
-    "src": "assets/deck/nissan/10.webp",
-    "r": 1.778
-   },
-   {
-    "src": "assets/deck/nissan/14.webp",
-    "r": 1.778
+    "src": "assets/work/136071709/hl-setores.webp",
+    "r": 1.778,
+    "video": "assets/work/136071709/hl-setores.mp4",
+    "poster": "assets/work/136071709/hl-setores.webp"
    }
   ],
   "135764741": [
@@ -99,24 +105,34 @@
   ],
   "118534117": [
    {
-    "src": "assets/deck/evil-apples/01.webp",
-    "r": 1.778
+    "src": "assets/work/118534117/hl-abertura.webp",
+    "r": 1.778,
+    "video": "assets/work/118534117/hl-abertura.mp4",
+    "poster": "assets/work/118534117/hl-abertura.webp"
    },
    {
-    "src": "assets/deck/evil-apples/02.webp",
-    "r": 1.778
+    "src": "assets/work/118534117/hl-rabisco.webp",
+    "r": 1.778,
+    "video": "assets/work/118534117/hl-rabisco.mp4",
+    "poster": "assets/work/118534117/hl-rabisco.webp"
    },
    {
-    "src": "assets/deck/evil-apples/08.webp",
-    "r": 1.778
+    "src": "assets/work/118534117/hl-componentes.webp",
+    "r": 1.778,
+    "video": "assets/work/118534117/hl-componentes.mp4",
+    "poster": "assets/work/118534117/hl-componentes.webp"
    },
    {
-    "src": "assets/deck/evil-apples/09.webp",
-    "r": 1.778
+    "src": "assets/work/118534117/hl-modos.webp",
+    "r": 1.778,
+    "video": "assets/work/118534117/hl-modos.mp4",
+    "poster": "assets/work/118534117/hl-modos.webp"
    },
    {
-    "src": "assets/deck/evil-apples/18.webp",
-    "r": 1.778
+    "src": "assets/work/118534117/hl-jogar.webp",
+    "r": 1.778,
+    "video": "assets/work/118534117/hl-jogar.mp4",
+    "poster": "assets/work/118534117/hl-jogar.webp"
    }
   ],
   "76147897": [
@@ -141,14 +157,14 @@
     "r": 1.777
    },
    {
-    "src": "assets/work/209221077/02.webp",
-    "r": 1.777
-   },
-   {
     "src": "assets/work/209221077/03.webp",
     "r": 1.825,
     "video": "assets/work/209221077/03.mp4",
     "poster": "assets/work/209221077/03-poster.webp"
+   },
+   {
+    "src": "assets/work/209221077/02.webp",
+    "r": 1.777
    },
    {
     "src": "assets/work/209221077/04.webp",
@@ -227,24 +243,28 @@
   ],
   "233337759": [
    {
-    "src": "assets/work/233337759/01.webp",
-    "r": 1.777
+    "src": "assets/work/233337759/hl-marca.webp",
+    "r": 1.778,
+    "video": "assets/work/233337759/hl-marca.mp4",
+    "poster": "assets/work/233337759/hl-marca.webp"
    },
    {
-    "src": "assets/work/233337759/02.webp",
-    "r": 1.777
+    "src": "assets/work/233337759/hl-alfabeto.webp",
+    "r": 1.778,
+    "video": "assets/work/233337759/hl-alfabeto.mp4",
+    "poster": "assets/work/233337759/hl-alfabeto.webp"
    },
    {
-    "src": "assets/work/233337759/03.webp",
-    "r": 1.777
+    "src": "assets/work/233337759/hl-cartazes.webp",
+    "r": 1.778,
+    "video": "assets/work/233337759/hl-cartazes.mp4",
+    "poster": "assets/work/233337759/hl-cartazes.webp"
    },
    {
-    "src": "assets/work/233337759/04.webp",
-    "r": 1.777
-   },
-   {
-    "src": "assets/work/233337759/05.webp",
-    "r": 1.777
+    "src": "assets/work/233337759/hl-fotos.webp",
+    "r": 1.778,
+    "video": "assets/work/233337759/hl-fotos.mp4",
+    "poster": "assets/work/233337759/hl-fotos.webp"
    }
   ],
   "135014753": [

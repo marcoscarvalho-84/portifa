@@ -751,6 +751,104 @@
       ]
     },
     {
+      "id": "118534117",
+      "title": "Evil Apples",
+      "meta": "Game UX · Art direction · NY",
+      "eyebrow": "Mobile card game · UX/UI · Art direction · 2021",
+      "summary": "UX/UI game design and art direction for Evil Apples, a mobile card game — from interaction design to illustration.",
+      "secondary": false,
+      "visible": true,
+      "source": "behance",
+      "behanceUrl": "https://www.behance.net/gallery/118534117/Evil-Apples-UXUI-Game-Design-Art-Direction",
+      "tools": [
+        "Adobe XD",
+        "Adobe Photoshop",
+        "Sketch",
+        "Adobe Illustrator"
+      ],
+      "cover": "assets/work/118534117/cover.webp",
+      "hoverImages": [
+        "assets/work/118534117/cover.webp"
+      ],
+      "firstImage": "assets/work/118534117/01.webp",
+      "blocks": [
+        {
+          "type": "image",
+          "src": "assets/work/118534117/01.webp",
+          "caption": "",
+          "alt": "",
+          "w": 1920,
+          "h": 3377,
+          "id": "bea01tile"
+        },
+        {
+          "type": "image",
+          "src": "assets/work/118534117/02.webp",
+          "caption": "",
+          "alt": "",
+          "w": 1920,
+          "h": 3377,
+          "id": "bea02tile"
+        },
+        {
+          "type": "image",
+          "src": "assets/work/118534117/03.webp",
+          "caption": "",
+          "alt": "",
+          "w": 1920,
+          "h": 3377,
+          "id": "bea03tile"
+        },
+        {
+          "type": "image",
+          "src": "assets/work/118534117/04.webp",
+          "caption": "",
+          "alt": "",
+          "w": 1920,
+          "h": 3377,
+          "id": "bea04tile"
+        },
+        {
+          "type": "image",
+          "src": "assets/work/118534117/05.webp",
+          "caption": "",
+          "alt": "",
+          "w": 1920,
+          "h": 3377,
+          "id": "bea05tile"
+        },
+        {
+          "type": "image",
+          "src": "assets/work/118534117/06.webp",
+          "caption": "",
+          "alt": "",
+          "w": 1920,
+          "h": 3377,
+          "id": "bea06tile"
+        },
+        {
+          "type": "image",
+          "src": "assets/work/118534117/07.webp",
+          "caption": "",
+          "alt": "",
+          "w": 1920,
+          "h": 3377,
+          "id": "bea07tile"
+        },
+        {
+          "type": "image",
+          "src": "assets/work/118534117/08.webp",
+          "caption": "",
+          "alt": "",
+          "w": 1920,
+          "h": 3377,
+          "id": "bea08tile"
+        }
+      ],
+      "subprojects": [],
+      "stats": []
+    },
+    {
       "id": "remessa",
       "title": "Remessa Online",
       "meta": "Product Design Lead · Fintech growth",
@@ -1140,104 +1238,6 @@
         }
       ],
       "subprojects": []
-    },
-    {
-      "id": "118534117",
-      "title": "Evil Apples",
-      "meta": "Game UX · Art direction · NY",
-      "eyebrow": "Mobile card game · UX/UI · Art direction · 2021",
-      "summary": "UX/UI game design and art direction for Evil Apples, a mobile card game — from interaction design to illustration.",
-      "secondary": false,
-      "visible": true,
-      "source": "behance",
-      "behanceUrl": "https://www.behance.net/gallery/118534117/Evil-Apples-UXUI-Game-Design-Art-Direction",
-      "tools": [
-        "Adobe XD",
-        "Adobe Photoshop",
-        "Sketch",
-        "Adobe Illustrator"
-      ],
-      "cover": "assets/work/118534117/cover.webp",
-      "hoverImages": [
-        "assets/work/118534117/cover.webp"
-      ],
-      "firstImage": "assets/work/118534117/01.webp",
-      "blocks": [
-        {
-          "type": "image",
-          "src": "assets/work/118534117/01.webp",
-          "caption": "",
-          "alt": "",
-          "w": 1920,
-          "h": 3377,
-          "id": "bea01tile"
-        },
-        {
-          "type": "image",
-          "src": "assets/work/118534117/02.webp",
-          "caption": "",
-          "alt": "",
-          "w": 1920,
-          "h": 3377,
-          "id": "bea02tile"
-        },
-        {
-          "type": "image",
-          "src": "assets/work/118534117/03.webp",
-          "caption": "",
-          "alt": "",
-          "w": 1920,
-          "h": 3377,
-          "id": "bea03tile"
-        },
-        {
-          "type": "image",
-          "src": "assets/work/118534117/04.webp",
-          "caption": "",
-          "alt": "",
-          "w": 1920,
-          "h": 3377,
-          "id": "bea04tile"
-        },
-        {
-          "type": "image",
-          "src": "assets/work/118534117/05.webp",
-          "caption": "",
-          "alt": "",
-          "w": 1920,
-          "h": 3377,
-          "id": "bea05tile"
-        },
-        {
-          "type": "image",
-          "src": "assets/work/118534117/06.webp",
-          "caption": "",
-          "alt": "",
-          "w": 1920,
-          "h": 3377,
-          "id": "bea06tile"
-        },
-        {
-          "type": "image",
-          "src": "assets/work/118534117/07.webp",
-          "caption": "",
-          "alt": "",
-          "w": 1920,
-          "h": 3377,
-          "id": "bea07tile"
-        },
-        {
-          "type": "image",
-          "src": "assets/work/118534117/08.webp",
-          "caption": "",
-          "alt": "",
-          "w": 1920,
-          "h": 3377,
-          "id": "bea08tile"
-        }
-      ],
-      "subprojects": [],
-      "stats": []
     },
     {
       "id": "76147897",
