@@ -448,6 +448,9 @@
     {
       "id": "lerdo-plataforma",
       "title": "LERDO · Commerce platform",
+      "videoCase": {
+        "youtube": "uGZVhQNsArk"
+      },
       "meta": "E-commerce · Platform · AI-first · Own API · Product design",
       "eyebrow": "Founder · Product design and build with AI · 2026",
       "summary": "An e-commerce and operations platform I designed and built with AI for LERDO, my apparel brand. One login instead of 26 tools, its own API, Claude plugged in, and live at lerdo.cc. Built from day one to be sold to other companies.",
