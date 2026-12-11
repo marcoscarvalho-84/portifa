@@ -2,7 +2,7 @@
   "version": 1,
   "revision": 1787083760399,
   "generatedFrom": "cms",
-  "count": 15,
+  "count": 16,
   "projects": [
     {
       "id": "solvefy",
@@ -4133,6 +4133,239 @@
       "stats": [],
       "hoverImages": [
         "assets/systems/decomposer/hl-home.webp"
+      ]
+    },
+    {
+      "id": "painel-de-controle",
+      "title": "Painel de Controle",
+      "division": "solutions",
+      "meta": "Closed test · Mac app · Python · Claude Code · Product design",
+      "eyebrow": "Solution 04 · Designed and built with Claude Code · 2026",
+      "summary": "A board for the Mac with every Claude Code project on one screen: a card and a monster per project, the question waiting on you, the progress, and how much time and how many tokens each one spent. In closed test, by invitation, at controlcontrol.vercel.app.",
+      "links": [
+        {
+          "kind": "waitlist",
+          "url": "https://controlcontrol.vercel.app"
+        }
+      ],
+      "subprojects": [
+        {
+          "id": "pain-1",
+          "title": "The problem",
+          "meta": "",
+          "hoverImages": [],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "I run many projects with Claude Code at the same time, and the one that stalls is the one waiting on a question I never saw. Painel de Controle puts every project on one board, on the Mac: a card and a monster per project, the question Claude is waiting on, the tasks done and the one in progress, and when I last worked on it.",
+              "id": "b2c5d2dec8279"
+            },
+            {
+              "id": "bfd3cdfae6c04",
+              "type": "image",
+              "src": "assets/systems/painel/hl-hero.webp",
+              "caption": "",
+              "alt": "Every Claude Code project on one screen",
+              "w": 1600,
+              "h": 900,
+              "video": "assets/systems/painel/hl-hero.mp4",
+              "poster": "assets/systems/painel/hl-hero.webp",
+              "ratio": "1600/900"
+            },
+            {
+              "id": "b2765ad844c1d",
+              "type": "image",
+              "src": "assets/systems/painel/01-card.webp",
+              "caption": "",
+              "alt": "A card from the inside: project, monster, question, progress",
+              "w": 720,
+              "h": 900
+            }
+          ],
+          "stats": [
+            {
+              "value": "217",
+              "label": "folders read across five roots"
+            },
+            {
+              "value": "23",
+              "label": "projects on the board"
+            },
+            {
+              "value": "~3 s",
+              "label": "from a finished task to the card"
+            }
+          ]
+        },
+        {
+          "id": "pain-2",
+          "title": "How it works",
+          "meta": "",
+          "hoverImages": [],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "It reads what Claude Code already writes for every session in ~/.claude/projects: the task list, each change of state and the end-of-turn recap, which often carries the one question that waits on me. Four parts do the job: a registry of every project, a collector that follows the logs live, a health check, and the board. It only reads: no hooks, no files in your projects, no account, no server. It keeps the project, the task and the time, nothing else.",
+              "id": "b758e6b02868c"
+            },
+            {
+              "id": "b6b3850dee640",
+              "type": "image",
+              "src": "assets/systems/painel/hl-demo.webp",
+              "caption": "",
+              "alt": "The real board in the demo, with invented projects",
+              "w": 1600,
+              "h": 900,
+              "video": "assets/systems/painel/hl-demo.mp4",
+              "poster": "assets/systems/painel/hl-demo.webp",
+              "ratio": "1600/900"
+            },
+            {
+              "id": "b26b816e7aa0f",
+              "type": "image",
+              "src": "assets/systems/painel/hl-card.webp",
+              "caption": "",
+              "alt": "The card, part by part, and its three levels",
+              "w": 1600,
+              "h": 900,
+              "video": "assets/systems/painel/hl-card.mp4",
+              "poster": "assets/systems/painel/hl-card.webp",
+              "ratio": "1600/900"
+            },
+            {
+              "id": "bea547fd987e6",
+              "type": "image",
+              "src": "assets/systems/painel/02-niveis.webp",
+              "caption": "",
+              "alt": "Three levels: project, session, task",
+              "w": 720,
+              "h": 900
+            }
+          ],
+          "stats": [
+            {
+              "value": "4",
+              "label": "parts: registry, collector, health check, board"
+            },
+            {
+              "value": "3",
+              "label": "levels: project, session, task"
+            },
+            {
+              "value": "0",
+              "label": "files written to your projects"
+            }
+          ]
+        },
+        {
+          "id": "pain-3",
+          "title": "A monster per project",
+          "meta": "",
+          "hoverImages": [],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "The name draws the monster and the state changes its face: working, waiting on you, done, stalled for days, asleep. A health check flags what needs me with four rules: a question pending more than 2 days, a session with open tasks quiet for more than 3, a project going cold after 7 to 14 days, and work with no next step. On its first run it flagged 9 of 23 projects.",
+              "id": "b342b85c26e82"
+            },
+            {
+              "id": "b455875a061b1",
+              "type": "image",
+              "src": "assets/systems/painel/hl-monstros.webp",
+              "caption": "",
+              "alt": "Type a name and the monster is drawn; change the state and its face changes",
+              "w": 1600,
+              "h": 900,
+              "video": "assets/systems/painel/hl-monstros.mp4",
+              "poster": "assets/systems/painel/hl-monstros.webp",
+              "ratio": "1600/900"
+            },
+            {
+              "id": "b85fdc6f35629",
+              "type": "image",
+              "src": "assets/systems/painel/03-monstro.webp",
+              "caption": "",
+              "alt": "A monster at work",
+              "w": 720,
+              "h": 900
+            }
+          ],
+          "stats": [
+            {
+              "value": "5",
+              "label": "states, each with its own face"
+            },
+            {
+              "value": "4",
+              "label": "health-check rules"
+            },
+            {
+              "value": "9 of 23",
+              "label": "projects flagged on the first run"
+            }
+          ]
+        },
+        {
+          "id": "pain-4",
+          "title": "Time, tokens and a closed test",
+          "meta": "",
+          "hoverImages": [],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "Each project shows its active time, its tokens and their list price on the API, which is not your bill. The board, the health check, the Mac app and search closed on 3 Dec 2026 with 40 acceptance criteria passed. On 9 Dec it got a public site with a waitlist and an invite code to download. Mac only, macOS 13 or newer, with Claude Code and Python 3; free during the test.",
+              "id": "b8f741d88dcba"
+            },
+            {
+              "id": "b125e3370bbf7",
+              "type": "image",
+              "src": "assets/systems/painel/hl-tokens.webp",
+              "caption": "",
+              "alt": "Time and tokens per project, sample numbers",
+              "w": 1600,
+              "h": 900,
+              "video": "assets/systems/painel/hl-tokens.mp4",
+              "poster": "assets/systems/painel/hl-tokens.webp",
+              "ratio": "1600/900"
+            },
+            {
+              "id": "b6d6986893d31",
+              "type": "image",
+              "src": "assets/systems/painel/04-tokens.webp",
+              "caption": "",
+              "alt": "Active time, tokens and list price per project",
+              "w": 720,
+              "h": 900
+            }
+          ],
+          "stats": [
+            {
+              "value": "40",
+              "label": "acceptance criteria passed"
+            },
+            {
+              "value": "1 day",
+              "label": "from baseline to the Mac app"
+            },
+            {
+              "value": "Free",
+              "label": "during the closed test"
+            }
+          ]
+        }
+      ],
+      "secondary": false,
+      "visible": true,
+      "source": "internal",
+      "featured": false,
+      "behanceUrl": "",
+      "tools": [],
+      "cover": null,
+      "firstImage": null,
+      "blocks": [],
+      "stats": [],
+      "hoverImages": [
+        "assets/systems/painel/hl-hero.webp"
       ]
     }
   ],

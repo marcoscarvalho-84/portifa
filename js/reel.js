@@ -24,8 +24,8 @@ const L = PT
 
 /* where a solution lives, shown right under its line (projects.json "links") */
 const LINK = PT
-  ? { download: () => 'Baixar o app', github: () => 'Código no GitHub', open: (t) => `Abrir o ${t}` }
-  : { download: () => 'Download the app', github: () => 'Code on GitHub', open: (t) => `Open ${t}` };
+  ? { download: () => 'Baixar o app', github: () => 'Código no GitHub', open: (t) => `Abrir o ${t}`, waitlist: () => 'Entrar na fila' }
+  : { download: () => 'Download the app', github: () => 'Code on GitHub', open: (t) => `Open ${t}`, waitlist: () => 'Join the waitlist' };
 function linksHTML(p) {
   const list = (Array.isArray(p.links) ? p.links : [])
     .filter(l => l && LINK[l.kind] && /^https:\/\//.test(l.url || ''));

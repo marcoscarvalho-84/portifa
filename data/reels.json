@@ -458,6 +458,38 @@
     "video": "assets/systems/analise/app-livre85.mp4",
     "poster": "assets/systems/analise/app-livre85.webp"
    }
+  ],
+  "painel-de-controle": [
+   {
+    "src": "assets/systems/painel/hl-hero.webp",
+    "r": 1.778,
+    "video": "assets/systems/painel/hl-hero.mp4",
+    "poster": "assets/systems/painel/hl-hero.webp"
+   },
+   {
+    "src": "assets/systems/painel/hl-demo.webp",
+    "r": 1.778,
+    "video": "assets/systems/painel/hl-demo.mp4",
+    "poster": "assets/systems/painel/hl-demo.webp"
+   },
+   {
+    "src": "assets/systems/painel/hl-card.webp",
+    "r": 1.778,
+    "video": "assets/systems/painel/hl-card.mp4",
+    "poster": "assets/systems/painel/hl-card.webp"
+   },
+   {
+    "src": "assets/systems/painel/hl-monstros.webp",
+    "r": 1.778,
+    "video": "assets/systems/painel/hl-monstros.mp4",
+    "poster": "assets/systems/painel/hl-monstros.webp"
+   },
+   {
+    "src": "assets/systems/painel/hl-tokens.webp",
+    "r": 1.778,
+    "video": "assets/systems/painel/hl-tokens.mp4",
+    "poster": "assets/systems/painel/hl-tokens.webp"
+   }
   ]
  }
 }

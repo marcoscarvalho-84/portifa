@@ -1083,6 +1083,128 @@
           }
         }
       }
+    },
+    "painel-de-controle": {
+      "meta": "Teste fechado · App para Mac · Python · Claude Code · Design de produto",
+      "eyebrow": "Solução 04 · Desenhado e construído com Claude Code · 2026",
+      "summary": "Um quadro para Mac com todos os projetos do Claude Code numa tela: um cartão e um monstro por projeto, a pergunta que espera você, o progresso e quanto tempo e quantos tokens cada um gastou. Em teste fechado, por convite, em controlcontrol.vercel.app.",
+      "subprojects": {
+        "pain-1": {
+          "title": "O problema",
+          "stats": [
+            {
+              "value": "217",
+              "label": "pastas lidas em cinco raízes"
+            },
+            {
+              "value": "23",
+              "label": "projetos no quadro"
+            },
+            {
+              "value": "~3 s",
+              "label": "da tarefa terminada até o cartão"
+            }
+          ],
+          "blocks": {
+            "b2c5d2dec8279": {
+              "text": "Eu toco muitos projetos com o Claude Code ao mesmo tempo, e o que trava é o que está esperando uma pergunta que eu não vi. O Painel de Controle põe todos os projetos num quadro só, no Mac: um cartão e um monstro por projeto, a pergunta que o Claude espera, as tarefas feitas e a que está em andamento, e quando eu mexi nele pela última vez."
+            },
+            "bfd3cdfae6c04": {
+              "alt": "Todos os projetos do Claude Code numa tela"
+            },
+            "b2765ad844c1d": {
+              "alt": "O cartão por dentro: projeto, monstro, pergunta, progresso"
+            }
+          }
+        },
+        "pain-2": {
+          "title": "Como funciona",
+          "stats": [
+            {
+              "value": "4",
+              "label": "partes: registro, coletor, verificador, quadro"
+            },
+            {
+              "value": "3",
+              "label": "níveis: projeto, sessão, tarefa"
+            },
+            {
+              "value": "0",
+              "label": "arquivos escritos nos seus projetos"
+            }
+          ],
+          "blocks": {
+            "b758e6b02868c": {
+              "text": "Ele lê o que o Claude Code já grava de cada sessão em ~/.claude/projects: a lista de tarefas, cada mudança de estado e o resumo do fim do turno, que muitas vezes traz a pergunta que espera por mim. Quatro partes fazem o trabalho: um registro de todos os projetos, um coletor que segue os registros ao vivo, um verificador e o quadro. Ele só lê: sem hooks, sem arquivos nos seus projetos, sem conta, sem servidor. Guarda o projeto, a tarefa e a hora, mais nada."
+            },
+            "b6b3850dee640": {
+              "alt": "O quadro de verdade na demonstração, com projetos inventados"
+            },
+            "b26b816e7aa0f": {
+              "alt": "O cartão, parte por parte, e os três níveis"
+            },
+            "bea547fd987e6": {
+              "alt": "Três níveis: projeto, sessão, tarefa"
+            }
+          }
+        },
+        "pain-3": {
+          "title": "Um monstro por projeto",
+          "stats": [
+            {
+              "value": "5",
+              "label": "estados, cada um com a sua cara"
+            },
+            {
+              "value": "4",
+              "label": "regras do verificador"
+            },
+            {
+              "value": "9 de 23",
+              "label": "projetos apontados na primeira rodada"
+            }
+          ],
+          "blocks": {
+            "b342b85c26e82": {
+              "text": "O nome desenha o monstro e o estado muda a cara dele: trabalhando, esperando você, terminou, parado há dias, dormindo. Um verificador aponta o que precisa de mim com quatro regras: pergunta pendente há mais de 2 dias, sessão com tarefa aberta parada há mais de 3, projeto esfriando depois de 7 a 14 dias e trabalho sem próximo passo. Na primeira rodada, ele apontou 9 de 23 projetos."
+            },
+            "b455875a061b1": {
+              "alt": "Escreva um nome e o monstro é desenhado; mude o estado e a cara muda"
+            },
+            "b85fdc6f35629": {
+              "alt": "Um monstro trabalhando"
+            }
+          }
+        },
+        "pain-4": {
+          "title": "Tempo, tokens e um teste fechado",
+          "stats": [
+            {
+              "value": "40",
+              "label": "critérios de aceite cumpridos"
+            },
+            {
+              "value": "1 dia",
+              "label": "do começo ao app de Mac"
+            },
+            {
+              "value": "Grátis",
+              "label": "durante o teste fechado"
+            }
+          ],
+          "blocks": {
+            "b8f741d88dcba": {
+              "text": "Cada projeto mostra o tempo ativo, os tokens e o preço de tabela deles na API, que não é a sua fatura. O quadro, o verificador, o app de Mac e a busca fecharam em 03/12/2026 com 40 critérios de aceite cumpridos. Em 09/12 ele ganhou um site público, com fila de espera e código de convite para baixar. Só para Mac, macOS 13 ou mais novo, com Claude Code e Python 3; de graça durante o teste."
+            },
+            "b125e3370bbf7": {
+              "alt": "Tempo e tokens por projeto, números de exemplo"
+            },
+            "b6d6986893d31": {
+              "alt": "Tempo ativo, tokens e preço de tabela por projeto"
+            }
+          }
+        }
+      }
     }
   }
 }
