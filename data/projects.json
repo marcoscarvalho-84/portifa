@@ -2,7 +2,7 @@
   "version": 1,
   "revision": 1787083760399,
   "generatedFrom": "cms",
-  "count": 16,
+  "count": 17,
   "projects": [
     {
       "id": "solvefy",
@@ -4366,6 +4366,239 @@
       "stats": [],
       "hoverImages": [
         "assets/systems/decomposer/hl-home.webp"
+      ]
+    },
+    {
+      "id": "compidea",
+      "title": "compidea",
+      "division": "solutions",
+      "meta": "Closed test · Web app · Next.js · React Flow · Product design",
+      "eyebrow": "Solution 05 · Designed and built with Claude Code · 2026",
+      "summary": "Reference boards for people who create. compidea gathers what you save from the internet, arranges it in boards per project and shows what links one piece to another, with wires that say why. In closed test, by invite code, at compidea.vercel.app.",
+      "links": [
+        {
+          "kind": "site",
+          "url": "https://compidea.vercel.app"
+        }
+      ],
+      "subprojects": [
+        {
+          "id": "cmp-1",
+          "title": "Compile references, find the idea",
+          "meta": "",
+          "hoverImages": [],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "Every piece of work I start begins by looking at what already exists, and those references end up scattered across tabs, folders and bookmarks. compidea gathers what I save from the internet, arranges it in boards per project and shows what links one piece to another. Each project has three parts: a pool, where everything falls; a board, where I think; and a link, where I show it.",
+              "id": "bb6e78a6b8e42"
+            },
+            {
+              "id": "b75b61f8a9e07",
+              "type": "image",
+              "src": "assets/systems/compidea/hl-hero.webp",
+              "caption": "",
+              "alt": "The board on the site: cards you can move, wired to each other",
+              "w": 1600,
+              "h": 900,
+              "video": "assets/systems/compidea/hl-hero.mp4",
+              "poster": "assets/systems/compidea/hl-hero.webp",
+              "ratio": "1600/900"
+            },
+            {
+              "id": "bdac88ed41a69",
+              "type": "image",
+              "src": "assets/systems/compidea/hl-oque.webp",
+              "caption": "",
+              "alt": "Pool, board and link: three parts per project",
+              "w": 1600,
+              "h": 900,
+              "video": "assets/systems/compidea/hl-oque.mp4",
+              "poster": "assets/systems/compidea/hl-oque.webp",
+              "ratio": "1600/900"
+            },
+            {
+              "id": "bae7774c66e1f",
+              "type": "image",
+              "src": "assets/systems/compidea/01-quadro.webp",
+              "caption": "",
+              "alt": "Image, video, quote, link and note on one board",
+              "w": 720,
+              "h": 900
+            }
+          ],
+          "stats": [
+            {
+              "value": "3",
+              "label": "parts per project: pool, board, link"
+            },
+            {
+              "value": "9",
+              "label": "item types, detected from the link or the file"
+            },
+            {
+              "value": "20",
+              "label": "links and files pasted at once, each in its own form"
+            }
+          ]
+        },
+        {
+          "id": "cmp-2",
+          "title": "Each piece shows as it is",
+          "meta": "",
+          "hoverImages": [],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "No need to open another tab. On the board the video plays, the image fills the card in its own proportion and the link shows the page with its cover, title and source. Figma, Miro, CodePen and Spline show a preview and open live on a click. PDFs show their first page, and .md and .txt files become notes. Paste several links at once and each one becomes a piece.",
+              "id": "b1acc0870c828"
+            },
+            {
+              "id": "bc11b44f47c93",
+              "type": "image",
+              "src": "assets/systems/compidea/hl-como.webp",
+              "caption": "",
+              "alt": "Link, image, video, embed, file and note, each in its own form",
+              "w": 1600,
+              "h": 900,
+              "video": "assets/systems/compidea/hl-como.mp4",
+              "poster": "assets/systems/compidea/hl-como.webp",
+              "ratio": "1600/900"
+            },
+            {
+              "id": "b657571903381",
+              "type": "image",
+              "src": "assets/systems/compidea/03-pecas.webp",
+              "caption": "",
+              "alt": "The image in its proportion, the video playing on the board",
+              "w": 720,
+              "h": 900
+            }
+          ],
+          "stats": [
+            {
+              "value": "9",
+              "label": "types: link, image, video, embed, file, note and more"
+            },
+            {
+              "value": "4",
+              "label": "embeds that open live: Figma, Miro, CodePen, Spline"
+            },
+            {
+              "value": "0",
+              "label": "tabs to open to see a piece"
+            }
+          ]
+        },
+        {
+          "id": "cmp-3",
+          "title": "The board, tool by tool",
+          "meta": "",
+          "hoverImages": [],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "The board follows the interaction model of Figma Weave: cards are nodes with ports, wires run between them and flows read left to right. A wire says why two pieces connect: inspires, contrasts with, evolves into or use in. Folders group pieces under a coloured tab, trail mode lights only the chain of ideas that passes through one piece, and output and junction boxes mark where a path arrives and where it splits. Comments take replies and can be resolved. Zoom adapts: from far you see the folders and how many pieces each holds, from close the whole card. Shortcuts are single letters, in the Adobe pattern.",
+              "id": "ba851265f413b"
+            },
+            {
+              "id": "bf142bf37ee60",
+              "type": "image",
+              "src": "assets/systems/compidea/hl-ferr.webp",
+              "caption": "",
+              "alt": "The board, tool by tool, with single-letter shortcuts",
+              "w": 1600,
+              "h": 900,
+              "video": "assets/systems/compidea/hl-ferr.mp4",
+              "poster": "assets/systems/compidea/hl-ferr.webp",
+              "ratio": "1600/900"
+            },
+            {
+              "id": "bded94ab6d8ea",
+              "type": "image",
+              "src": "assets/systems/compidea/02-partes.webp",
+              "caption": "",
+              "alt": "Where everything falls, where you think, where you show",
+              "w": 720,
+              "h": 900
+            }
+          ],
+          "stats": [
+            {
+              "value": "4",
+              "label": "kinds of wire: inspires, contrasts with, evolves into, use in"
+            },
+            {
+              "value": "100",
+              "label": "steps of undo; the trash keeps everything"
+            },
+            {
+              "value": "1 key",
+              "label": "per tool, in the Adobe pattern"
+            }
+          ]
+        },
+        {
+          "id": "cmp-4",
+          "title": "From a loose link to a board an AI can read",
+          "meta": "",
+          "hoverImages": [],
+          "blocks": [
+            {
+              "type": "text",
+              "text": "A read-only link shows the board to people with no account, and another link hands the whole board to an AI as text, with every piece cited. Since 15 Dec 2026 an MCP server lets language models read the boards and add to them with a personal token. It was built in phases from a spec I wrote on 2 Dec 2026: foundation on 3 Dec, the pool on 7 Dec and the board on 15 Dec. The browser extension for Chrome and Dia is next, then an AI layer that reads each board and says where the project points, separating what was observed from what was inferred. It runs on Next.js, React Flow and Postgres with vectors, and it is in a closed test: each invite code opens an account with its own workspace.",
+              "id": "b15a62595997d"
+            },
+            {
+              "id": "b3f37debb3c0b",
+              "type": "image",
+              "src": "assets/systems/compidea/hl-dia.webp",
+              "caption": "",
+              "alt": "A day of work, step by step, from a loose link to a finished board",
+              "w": 1600,
+              "h": 900,
+              "video": "assets/systems/compidea/hl-dia.mp4",
+              "poster": "assets/systems/compidea/hl-dia.webp",
+              "ratio": "1600/900"
+            },
+            {
+              "id": "bc7a0a47d937f",
+              "type": "image",
+              "src": "assets/systems/compidea/04-dia.webp",
+              "caption": "",
+              "alt": "Step by step: from a reference to the path",
+              "w": 720,
+              "h": 900
+            }
+          ],
+          "stats": [
+            {
+              "value": "3 of 6",
+              "label": "build phases closed"
+            },
+            {
+              "value": "30",
+              "label": "end-to-end tests"
+            },
+            {
+              "value": "MCP",
+              "label": "language models read the boards and add to them"
+            }
+          ]
+        }
+      ],
+      "secondary": false,
+      "visible": true,
+      "source": "internal",
+      "featured": false,
+      "behanceUrl": "",
+      "tools": [],
+      "cover": null,
+      "firstImage": null,
+      "blocks": [],
+      "stats": [],
+      "hoverImages": [
+        "assets/systems/compidea/hl-hero.webp"
       ]
     }
   ],

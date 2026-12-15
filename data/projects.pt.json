@@ -1205,6 +1205,128 @@
           }
         }
       }
+    },
+    "compidea": {
+      "meta": "Teste fechado · Web app · Next.js · React Flow · Design de produto",
+      "eyebrow": "Solução 05 · Desenhado e construído com Claude Code · 2026",
+      "summary": "Quadros de referência para quem cria. A compidea junta o que você salva pela internet, arruma tudo em quadros por projeto e mostra o que liga uma peça à outra, com fios que dizem por quê. Em teste fechado, por código de convite, em compidea.vercel.app.",
+      "subprojects": {
+        "cmp-1": {
+          "title": "Compile referências, encontre a ideia",
+          "stats": [
+            {
+              "value": "3",
+              "label": "partes por projeto: pool, board, link"
+            },
+            {
+              "value": "9",
+              "label": "tipos de peça, detectados pelo link ou pelo arquivo"
+            },
+            {
+              "value": "20",
+              "label": "links e arquivos colados de uma vez, cada um na sua forma"
+            }
+          ],
+          "blocks": {
+            "bb6e78a6b8e42": {
+              "text": "Todo trabalho que eu começo nasce olhando o que já existe, e essas referências acabam espalhadas em abas, pastas e favoritos. A compidea junta o que eu salvo pela internet, arruma tudo em quadros por projeto e mostra o que liga uma peça à outra. Cada projeto tem três partes: um pool, onde tudo cai; um board, onde eu penso; e um link, onde eu mostro."
+            },
+            "b75b61f8a9e07": {
+              "alt": "O board do site: cards que se movem, ligados uns aos outros"
+            },
+            "bdac88ed41a69": {
+              "alt": "Pool, board e link: três partes por projeto"
+            },
+            "bae7774c66e1f": {
+              "alt": "Imagem, vídeo, citação, link e nota num board só"
+            }
+          }
+        },
+        "cmp-2": {
+          "title": "Cada peça aparece do jeito que ela é",
+          "stats": [
+            {
+              "value": "9",
+              "label": "tipos: link, imagem, vídeo, embed, arquivo, nota e mais"
+            },
+            {
+              "value": "4",
+              "label": "embeds que abrem ao vivo: Figma, Miro, CodePen, Spline"
+            },
+            {
+              "value": "0",
+              "label": "abas para abrir para ver uma peça"
+            }
+          ],
+          "blocks": {
+            "b1acc0870c828": {
+              "text": "Não precisa abrir outra aba. No board, o vídeo toca, a imagem ocupa o card inteira na proporção dela e o link mostra a página com capa, título e site de origem. Figma, Miro, CodePen e Spline mostram uma prévia e abrem ao vivo com um clique. PDFs mostram a primeira página, e arquivos .md e .txt viram notas. Cole vários links de uma vez e cada um vira uma peça."
+            },
+            "bc11b44f47c93": {
+              "alt": "Link, imagem, vídeo, embed, arquivo e nota, cada um na sua forma"
+            },
+            "b657571903381": {
+              "alt": "A imagem na proporção dela, o vídeo tocando no board"
+            }
+          }
+        },
+        "cmp-3": {
+          "title": "O board, ferramenta por ferramenta",
+          "stats": [
+            {
+              "value": "4",
+              "label": "tipos de fio: inspira, contrasta com, evolui para, usar em"
+            },
+            {
+              "value": "100",
+              "label": "passos para desfazer; a lixeira guarda tudo"
+            },
+            {
+              "value": "1 tecla",
+              "label": "por ferramenta, no padrão Adobe"
+            }
+          ],
+          "blocks": {
+            "ba851265f413b": {
+              "text": "O board segue o modelo de interação do Figma Weave: os cards são nós com portas, os fios correm entre eles e os fluxos leem da esquerda para a direita. Um fio diz por que duas peças se ligam: inspira, contrasta com, evolui para ou usar em. Pastas agrupam peças com uma aba colorida, o modo trilha acende só a corrente de ideias que passa por uma peça, e caixas de saída e junção marcam aonde um caminho chega e onde ele se divide. Comentários aceitam resposta e podem ser resolvidos. O zoom se adapta: de longe, você vê as pastas e quantas peças cada uma tem; de perto, o card inteiro. Os atalhos são de uma letra, no padrão Adobe."
+            },
+            "bf142bf37ee60": {
+              "alt": "O board, ferramenta por ferramenta, com atalhos de uma letra"
+            },
+            "bded94ab6d8ea": {
+              "alt": "Onde tudo cai, onde você pensa, onde você mostra"
+            }
+          }
+        },
+        "cmp-4": {
+          "title": "Do link solto a um board que uma IA lê",
+          "stats": [
+            {
+              "value": "3 de 6",
+              "label": "fases de construção fechadas"
+            },
+            {
+              "value": "30",
+              "label": "testes de ponta a ponta"
+            },
+            {
+              "value": "MCP",
+              "label": "modelos de linguagem leem os boards e acrescentam peças"
+            }
+          ],
+          "blocks": {
+            "b15a62595997d": {
+              "text": "Um link só de leitura mostra o board para quem não tem conta, e outro link entrega o board inteiro como texto para uma IA, com cada peça citada. Desde 15/12/2026, um servidor MCP deixa os modelos de linguagem lerem os boards e acrescentarem peças com um token pessoal. Ela foi construída em fases a partir de uma spec que eu escrevi em 02/12/2026: a fundação em 03/12, o pool em 07/12 e o board em 15/12. A extensão para Chrome e Dia vem agora, e depois uma camada de IA que lê cada board e diz para onde o projeto aponta, separando o que foi observado do que foi deduzido. Roda em Next.js, React Flow e Postgres com vetores, e está em teste fechado: cada código de convite abre uma conta com o seu próprio espaço."
+            },
+            "b3f37debb3c0b": {
+              "alt": "Um dia de trabalho, passo a passo, do link solto ao quadro pronto"
+            },
+            "bc7a0a47d937f": {
+              "alt": "Passo a passo: da referência ao caminho"
+            }
+          }
+        }
+      }
     }
   }
 }

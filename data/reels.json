@@ -490,6 +490,38 @@
     "video": "assets/systems/control-control/hl-painel.mp4",
     "poster": "assets/systems/control-control/hl-painel.webp"
    }
+  ],
+  "compidea": [
+   {
+    "src": "assets/systems/compidea/hl-hero.webp",
+    "r": 1.778,
+    "video": "assets/systems/compidea/hl-hero.mp4",
+    "poster": "assets/systems/compidea/hl-hero.webp"
+   },
+   {
+    "src": "assets/systems/compidea/hl-oque.webp",
+    "r": 1.778,
+    "video": "assets/systems/compidea/hl-oque.mp4",
+    "poster": "assets/systems/compidea/hl-oque.webp"
+   },
+   {
+    "src": "assets/systems/compidea/hl-como.webp",
+    "r": 1.778,
+    "video": "assets/systems/compidea/hl-como.mp4",
+    "poster": "assets/systems/compidea/hl-como.webp"
+   },
+   {
+    "src": "assets/systems/compidea/hl-ferr.webp",
+    "r": 1.778,
+    "video": "assets/systems/compidea/hl-ferr.mp4",
+    "poster": "assets/systems/compidea/hl-ferr.webp"
+   },
+   {
+    "src": "assets/systems/compidea/hl-dia.webp",
+    "r": 1.778,
+    "video": "assets/systems/compidea/hl-dia.mp4",
+    "poster": "assets/systems/compidea/hl-dia.webp"
+   }
   ]
  }
 }
