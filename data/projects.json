@@ -4136,12 +4136,12 @@
       ]
     },
     {
-      "id": "painel-de-controle",
-      "title": "Painel de Controle",
+      "id": "control-control",
+      "title": "Control Control",
       "division": "solutions",
-      "meta": "Closed test · Mac app · Python · Claude Code · Product design",
+      "meta": "In test · Mac app · Python · Claude Code · Product design",
       "eyebrow": "Solution 04 · Designed and built with Claude Code · 2026",
-      "summary": "A board for the Mac with every Claude Code project on one screen: a card and a monster per project, the question waiting on you, the progress, and how much time and how many tokens each one spent. In closed test, by invitation, at controlcontrol.vercel.app.",
+      "summary": "Your AI projects on one board, on the Mac. Each request to Claude Code becomes a project with a card and a robot of its own: what is working, what waits on you, tasks, roadmap, and how much time, how many tokens and how many dollars each one spent. In a test with a few people, at controlcontrol.vercel.app.",
       "links": [
         {
           "kind": "waitlist",
@@ -4150,34 +4150,34 @@
       ],
       "subprojects": [
         {
-          "id": "pain-1",
-          "title": "The problem",
+          "id": "cc-1",
+          "title": "Every project has a beginning",
           "meta": "",
           "hoverImages": [],
           "blocks": [
             {
               "type": "text",
-              "text": "I run many projects with Claude Code at the same time, and the one that stalls is the one waiting on a question I never saw. Painel de Controle puts every project on one board, on the Mac: a card and a monster per project, the question Claude is waiting on, the tasks done and the one in progress, and when I last worked on it.",
-              "id": "b2c5d2dec8279"
+              "text": "I run many projects with Claude Code at the same time, and the one that stalls is the one waiting on a question I never saw. Control Control starts from one idea: every project has a beginning, and organizing it from the start is the best way. Each request to Claude Code becomes a project on one board on the Mac, with a card and a robot of its own.",
+              "id": "bc36e02309fc3"
             },
             {
-              "id": "bfd3cdfae6c04",
+              "id": "bb3d22c675e0d",
               "type": "image",
-              "src": "assets/systems/painel/hl-hero.webp",
+              "src": "assets/systems/control-control/hl-hero.webp",
               "caption": "",
-              "alt": "Every Claude Code project on one screen",
+              "alt": "Control Control: your AI projects on one board",
               "w": 1600,
               "h": 900,
-              "video": "assets/systems/painel/hl-hero.mp4",
-              "poster": "assets/systems/painel/hl-hero.webp",
+              "video": "assets/systems/control-control/hl-hero.mp4",
+              "poster": "assets/systems/control-control/hl-hero.webp",
               "ratio": "1600/900"
             },
             {
-              "id": "b2765ad844c1d",
+              "id": "b96a0ef4eea92",
               "type": "image",
-              "src": "assets/systems/painel/01-card.webp",
+              "src": "assets/systems/control-control/01-card.webp",
               "caption": "",
-              "alt": "A card from the inside: project, monster, question, progress",
+              "alt": "A card is born: the project, its robot and its tasks",
               "w": 720,
               "h": 900
             }
@@ -4198,46 +4198,34 @@
           ]
         },
         {
-          "id": "pain-2",
-          "title": "How it works",
+          "id": "cc-2",
+          "title": "One card per project",
           "meta": "",
           "hoverImages": [],
           "blocks": [
             {
               "type": "text",
-              "text": "It reads what Claude Code already writes for every session in ~/.claude/projects: the task list, each change of state and the end-of-turn recap, which often carries the one question that waits on me. Four parts do the job: a registry of every project, a collector that follows the logs live, a health check, and the board. It only reads: no hooks, no files in your projects, no account, no server. It keeps the project, the task and the time, nothing else.",
-              "id": "b758e6b02868c"
+              "text": "It reads what Claude Code already writes for every session in ~/.claude/projects and builds one card per project: the tasks done, the one in progress and what is left. When Claude asks something, the card says so and waits for my answer, and one click opens the project's last session in Claude. Four parts do the job: a registry of every project, a collector that follows the logs live, a health check, and the board. It only reads: no hooks, no files in your projects, no account, no server.",
+              "id": "b7b1f3ab6da43"
             },
             {
-              "id": "b6b3850dee640",
+              "id": "b744084871f7a",
               "type": "image",
-              "src": "assets/systems/painel/hl-demo.webp",
+              "src": "assets/systems/control-control/hl-card.webp",
               "caption": "",
-              "alt": "The real board in the demo, with invented projects",
+              "alt": "Each Claude Code session becomes a task on the card",
               "w": 1600,
               "h": 900,
-              "video": "assets/systems/painel/hl-demo.mp4",
-              "poster": "assets/systems/painel/hl-demo.webp",
+              "video": "assets/systems/control-control/hl-card.mp4",
+              "poster": "assets/systems/control-control/hl-card.webp",
               "ratio": "1600/900"
             },
             {
-              "id": "b26b816e7aa0f",
+              "id": "b01a09f11d63a",
               "type": "image",
-              "src": "assets/systems/painel/hl-card.webp",
+              "src": "assets/systems/control-control/02-pergunta.webp",
               "caption": "",
-              "alt": "The card, part by part, and its three levels",
-              "w": 1600,
-              "h": 900,
-              "video": "assets/systems/painel/hl-card.mp4",
-              "poster": "assets/systems/painel/hl-card.webp",
-              "ratio": "1600/900"
-            },
-            {
-              "id": "bea547fd987e6",
-              "type": "image",
-              "src": "assets/systems/painel/02-niveis.webp",
-              "caption": "",
-              "alt": "Three levels: project, session, task",
+              "alt": "Waiting on you: the question stays on the card",
               "w": 720,
               "h": 900
             }
@@ -4258,43 +4246,30 @@
           ]
         },
         {
-          "id": "pain-3",
-          "title": "A monster per project",
+          "id": "cc-3",
+          "title": "Everything about each project",
           "meta": "",
           "hoverImages": [],
           "blocks": [
             {
               "type": "text",
-              "text": "The name draws the monster and the state changes its face: working, waiting on you, done, stalled for days, asleep. A health check flags what needs me with four rules: a question pending more than 2 days, a session with open tasks quiet for more than 3, a project going cold after 7 to 14 days, and work with no next step. On its first run it flagged 9 of 23 projects.",
-              "id": "b342b85c26e82"
+              "text": "Opening a card shows the project inside: the question Claude is waiting on, a task board with Claude's tasks and mine, the versions with what is left in each, and the time, tokens and dollars of every session. The cost is the API list price of the tokens, not your bill. A health check flags what needs me with four rules: a question pending more than 2 days, a session with open tasks quiet for more than 3, a project going cold after 7 to 14 days, and work with no next step. On its first run it flagged 9 of 23 projects.",
+              "id": "b3899145cb970"
             },
             {
-              "id": "b455875a061b1",
+              "id": "bd8e042039d15",
               "type": "image",
-              "src": "assets/systems/painel/hl-monstros.webp",
+              "src": "assets/systems/control-control/hl-projeto.webp",
               "caption": "",
-              "alt": "Type a name and the monster is drawn; change the state and its face changes",
+              "alt": "Roadmap, task board, and time and cost per session",
               "w": 1600,
               "h": 900,
-              "video": "assets/systems/painel/hl-monstros.mp4",
-              "poster": "assets/systems/painel/hl-monstros.webp",
+              "video": "assets/systems/control-control/hl-projeto.mp4",
+              "poster": "assets/systems/control-control/hl-projeto.webp",
               "ratio": "1600/900"
-            },
-            {
-              "id": "b85fdc6f35629",
-              "type": "image",
-              "src": "assets/systems/painel/03-monstro.webp",
-              "caption": "",
-              "alt": "A monster at work",
-              "w": 720,
-              "h": 900
             }
           ],
           "stats": [
-            {
-              "value": "5",
-              "label": "states, each with its own face"
-            },
             {
               "value": "4",
               "label": "health-check rules"
@@ -4302,54 +4277,79 @@
             {
               "value": "9 of 23",
               "label": "projects flagged on the first run"
+            },
+            {
+              "value": "$",
+              "label": "list price per session, not your bill"
             }
           ]
         },
         {
-          "id": "pain-4",
-          "title": "Time, tokens and a closed test",
+          "id": "cc-4",
+          "title": "All your work, in one place",
           "meta": "",
           "hoverImages": [],
           "blocks": [
             {
               "type": "text",
-              "text": "Each project shows its active time, its tokens and their list price on the API, which is not your bill. The board, the health check, the Mac app and search closed on 3 Dec 2026 with 40 acceptance criteria passed. On 9 Dec it got a public site with a waitlist and an invite code to download. Mac only, macOS 13 or newer, with Claude Code and Python 3; free during the test.",
-              "id": "b8f741d88dcba"
+              "text": "All projects side by side, each with one status: working, waiting on you, done or stalled. After two weeks with no work, a card goes to sleep and gets out of the way. Search and workspaces separate the projects by client or area, and the skills and agents Claude Code uses sit next to the work. It began as Painel de Controle, with a monster per project; on 14 Dec 2026 the board started drawing a robot for each one, from 30 kinds, and the product became Control Control. The board, the health check, the Mac app and search closed with 40 acceptance criteria passed. It is now in a test with a few people, who get an invite code to download it.",
+              "id": "bdcd688e6fe43"
             },
             {
-              "id": "b125e3370bbf7",
+              "id": "b7fc4da15d965",
               "type": "image",
-              "src": "assets/systems/painel/hl-tokens.webp",
+              "src": "assets/systems/control-control/hl-juntos.webp",
               "caption": "",
-              "alt": "Time and tokens per project, sample numbers",
+              "alt": "Every project side by side, one status per card",
               "w": 1600,
               "h": 900,
-              "video": "assets/systems/painel/hl-tokens.mp4",
-              "poster": "assets/systems/painel/hl-tokens.webp",
+              "video": "assets/systems/control-control/hl-juntos.mp4",
+              "poster": "assets/systems/control-control/hl-juntos.webp",
               "ratio": "1600/900"
             },
             {
-              "id": "b6d6986893d31",
+              "id": "b235ea1142946",
               "type": "image",
-              "src": "assets/systems/painel/04-tokens.webp",
+              "src": "assets/systems/control-control/hl-painel.webp",
               "caption": "",
-              "alt": "Active time, tokens and list price per project",
+              "alt": "The real board, on made-up projects",
+              "w": 1600,
+              "h": 900,
+              "video": "assets/systems/control-control/hl-painel.mp4",
+              "poster": "assets/systems/control-control/hl-painel.webp",
+              "ratio": "1600/900"
+            },
+            {
+              "id": "bd9f8e593bdc0",
+              "type": "image",
+              "src": "assets/systems/control-control/03-juntos.webp",
+              "caption": "",
+              "alt": "All projects, one status per card",
+              "w": 720,
+              "h": 900
+            },
+            {
+              "id": "b93fdf0183c32",
+              "type": "image",
+              "src": "assets/systems/control-control/04-fila.webp",
+              "caption": "",
+              "alt": "In a test with a few people",
               "w": 720,
               "h": 900
             }
           ],
           "stats": [
             {
+              "value": "30",
+              "label": "kinds of robot, one per project"
+            },
+            {
+              "value": "2 weeks",
+              "label": "until a quiet card goes to sleep"
+            },
+            {
               "value": "40",
               "label": "acceptance criteria passed"
-            },
-            {
-              "value": "1 day",
-              "label": "from baseline to the Mac app"
-            },
-            {
-              "value": "Free",
-              "label": "during the closed test"
             }
           ]
         }
@@ -4365,7 +4365,7 @@
       "blocks": [],
       "stats": [],
       "hoverImages": [
-        "assets/systems/painel/hl-hero.webp"
+        "assets/systems/control-control/hl-hero.webp"
       ]
     }
   ],

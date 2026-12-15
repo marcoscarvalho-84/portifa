@@ -296,7 +296,10 @@ const params = new URLSearchParams(location.search);
 /* a clean address like /solvefy is a server rewrite to projeto.html?id=solvefy:
    the browser never sees the ?id=, so the case is read from the path */
 const slug = location.pathname.replace(/^\/+|\/+$/g, '').replace(/\.html$/, '');
-const id = params.get('id') || (slug && slug !== 'projeto' ? slug : null);
+/* renamed cases keep their old links working */
+const RENAMED = { 'painel-de-controle': 'control-control' };
+const id0 = params.get('id') || (slug && slug !== 'projeto' ? slug : null);
+const id = RENAMED[id0] || id0;
 const app = document.getElementById('app');
 let data = null, project = null;
 

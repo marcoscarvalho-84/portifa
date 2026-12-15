@@ -1084,13 +1084,13 @@
         }
       }
     },
-    "painel-de-controle": {
-      "meta": "Teste fechado · App para Mac · Python · Claude Code · Design de produto",
+    "control-control": {
+      "meta": "Em teste · App para Mac · Python · Claude Code · Design de produto",
       "eyebrow": "Solução 04 · Desenhado e construído com Claude Code · 2026",
-      "summary": "Um quadro para Mac com todos os projetos do Claude Code numa tela: um cartão e um monstro por projeto, a pergunta que espera você, o progresso e quanto tempo e quantos tokens cada um gastou. Em teste fechado, por convite, em controlcontrol.vercel.app.",
+      "summary": "Seus projetos de AI num painel só, no Mac. Cada pedido ao Claude Code vira um projeto com um card e um robô só dele: o que está trabalhando, o que espera você, as tarefas, o roadmap e quanto tempo, tokens e dólares cada um gastou. Em teste com poucas pessoas, em controlcontrol.vercel.app.",
       "subprojects": {
-        "pain-1": {
-          "title": "O problema",
+        "cc-1": {
+          "title": "Todo projeto tem um início",
           "stats": [
             {
               "value": "217",
@@ -1098,31 +1098,31 @@
             },
             {
               "value": "23",
-              "label": "projetos no quadro"
+              "label": "projetos no painel"
             },
             {
               "value": "~3 s",
-              "label": "da tarefa terminada até o cartão"
+              "label": "da tarefa terminada até o card"
             }
           ],
           "blocks": {
-            "b2c5d2dec8279": {
-              "text": "Eu toco muitos projetos com o Claude Code ao mesmo tempo, e o que trava é o que está esperando uma pergunta que eu não vi. O Painel de Controle põe todos os projetos num quadro só, no Mac: um cartão e um monstro por projeto, a pergunta que o Claude espera, as tarefas feitas e a que está em andamento, e quando eu mexi nele pela última vez."
+            "bc36e02309fc3": {
+              "text": "Eu toco muitos projetos com o Claude Code ao mesmo tempo, e o que trava é o que está esperando uma pergunta que eu não vi. O Control Control parte de uma ideia: todo projeto tem um início, e organizá-lo desde o princípio é o melhor caminho. Cada pedido ao Claude Code vira um projeto num painel só, no Mac, com um card e um robô só dele."
             },
-            "bfd3cdfae6c04": {
-              "alt": "Todos os projetos do Claude Code numa tela"
+            "bb3d22c675e0d": {
+              "alt": "Control Control: seus projetos de AI num painel só"
             },
-            "b2765ad844c1d": {
-              "alt": "O cartão por dentro: projeto, monstro, pergunta, progresso"
+            "b96a0ef4eea92": {
+              "alt": "Um card nasce: o projeto, o robô e as tarefas"
             }
           }
         },
-        "pain-2": {
-          "title": "Como funciona",
+        "cc-2": {
+          "title": "Um card por projeto",
           "stats": [
             {
               "value": "4",
-              "label": "partes: registro, coletor, verificador, quadro"
+              "label": "partes: registro, coletor, verificador, painel"
             },
             {
               "value": "3",
@@ -1134,27 +1134,20 @@
             }
           ],
           "blocks": {
-            "b758e6b02868c": {
-              "text": "Ele lê o que o Claude Code já grava de cada sessão em ~/.claude/projects: a lista de tarefas, cada mudança de estado e o resumo do fim do turno, que muitas vezes traz a pergunta que espera por mim. Quatro partes fazem o trabalho: um registro de todos os projetos, um coletor que segue os registros ao vivo, um verificador e o quadro. Ele só lê: sem hooks, sem arquivos nos seus projetos, sem conta, sem servidor. Guarda o projeto, a tarefa e a hora, mais nada."
+            "b7b1f3ab6da43": {
+              "text": "Ele lê o que o Claude Code já grava de cada sessão em ~/.claude/projects e monta um card por projeto: as tarefas feitas, a que está em curso e o que falta. Quando o Claude pergunta, o card avisa e espera a minha resposta, e um clique abre a última sessão do projeto no Claude. Quatro partes fazem o trabalho: um registro de todos os projetos, um coletor que segue os registros ao vivo, um verificador e o painel. Ele só lê: sem hooks, sem arquivos nos seus projetos, sem conta, sem servidor."
             },
-            "b6b3850dee640": {
-              "alt": "O quadro de verdade na demonstração, com projetos inventados"
+            "b744084871f7a": {
+              "alt": "Cada sessão do Claude Code vira uma tarefa no card"
             },
-            "b26b816e7aa0f": {
-              "alt": "O cartão, parte por parte, e os três níveis"
-            },
-            "bea547fd987e6": {
-              "alt": "Três níveis: projeto, sessão, tarefa"
+            "b01a09f11d63a": {
+              "alt": "Esperando você: a pergunta fica no card"
             }
           }
         },
-        "pain-3": {
-          "title": "Um monstro por projeto",
+        "cc-3": {
+          "title": "Tudo sobre cada projeto",
           "stats": [
-            {
-              "value": "5",
-              "label": "estados, cada um com a sua cara"
-            },
             {
               "value": "4",
               "label": "regras do verificador"
@@ -1162,45 +1155,52 @@
             {
               "value": "9 de 23",
               "label": "projetos apontados na primeira rodada"
+            },
+            {
+              "value": "$",
+              "label": "preço de tabela por sessão, não a sua fatura"
             }
           ],
           "blocks": {
-            "b342b85c26e82": {
-              "text": "O nome desenha o monstro e o estado muda a cara dele: trabalhando, esperando você, terminou, parado há dias, dormindo. Um verificador aponta o que precisa de mim com quatro regras: pergunta pendente há mais de 2 dias, sessão com tarefa aberta parada há mais de 3, projeto esfriando depois de 7 a 14 dias e trabalho sem próximo passo. Na primeira rodada, ele apontou 9 de 23 projetos."
+            "b3899145cb970": {
+              "text": "Abrir um card mostra o projeto por dentro: a pergunta que o Claude espera, um quadro com as tarefas dele e as minhas, as versões com o que falta em cada uma, e o tempo, os tokens e os dólares de cada sessão. O custo é o preço de tabela dos tokens na API, não a sua fatura. Um verificador aponta o que precisa de mim com quatro regras: pergunta pendente há mais de 2 dias, sessão com tarefa aberta parada há mais de 3, projeto esfriando depois de 7 a 14 dias e trabalho sem próximo passo. Na primeira rodada, ele apontou 9 de 23 projetos."
             },
-            "b455875a061b1": {
-              "alt": "Escreva um nome e o monstro é desenhado; mude o estado e a cara muda"
-            },
-            "b85fdc6f35629": {
-              "alt": "Um monstro trabalhando"
+            "bd8e042039d15": {
+              "alt": "Roadmap, quadro de tarefas e tempo e custo por sessão"
             }
           }
         },
-        "pain-4": {
-          "title": "Tempo, tokens e um teste fechado",
+        "cc-4": {
+          "title": "Todo o seu trabalho, num lugar só",
           "stats": [
+            {
+              "value": "30",
+              "label": "tipos de robô, um por projeto"
+            },
+            {
+              "value": "2 semanas",
+              "label": "até um card parado dormir"
+            },
             {
               "value": "40",
               "label": "critérios de aceite cumpridos"
-            },
-            {
-              "value": "1 dia",
-              "label": "do começo ao app de Mac"
-            },
-            {
-              "value": "Grátis",
-              "label": "durante o teste fechado"
             }
           ],
           "blocks": {
-            "b8f741d88dcba": {
-              "text": "Cada projeto mostra o tempo ativo, os tokens e o preço de tabela deles na API, que não é a sua fatura. O quadro, o verificador, o app de Mac e a busca fecharam em 03/12/2026 com 40 critérios de aceite cumpridos. Em 09/12 ele ganhou um site público, com fila de espera e código de convite para baixar. Só para Mac, macOS 13 ou mais novo, com Claude Code e Python 3; de graça durante o teste."
+            "bdcd688e6fe43": {
+              "text": "Todos os projetos lado a lado, cada um com um status: trabalhando, esperando você, terminado ou parado. Depois de duas semanas sem trabalho, o card dorme e sai do caminho. Busca e workspaces separam os projetos por cliente ou área, e as skills e os agentes que o Claude Code usa ficam ao lado do trabalho. Ele começou como Painel de Controle, com um monstro por projeto; em 14/12/2026 o painel passou a desenhar um robô para cada um, entre 30 tipos, e o produto virou Control Control. O painel, o verificador, o app de Mac e a busca fecharam com 40 critérios de aceite cumpridos. Agora está em teste com poucas pessoas, que recebem um código de convite para baixar."
             },
-            "b125e3370bbf7": {
-              "alt": "Tempo e tokens por projeto, números de exemplo"
+            "b7fc4da15d965": {
+              "alt": "Todos os projetos lado a lado, um status por card"
             },
-            "b6d6986893d31": {
-              "alt": "Tempo ativo, tokens e preço de tabela por projeto"
+            "b235ea1142946": {
+              "alt": "O painel de verdade, com projetos inventados"
+            },
+            "bd9f8e593bdc0": {
+              "alt": "Todos os projetos, um status por card"
+            },
+            "b93fdf0183c32": {
+              "alt": "Em teste com poucas pessoas"
             }
           }
         }
